@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=
+    , initial-scale=1.0"
+    />
+    <title>Capacity Building Prog.</title>
+      <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="../masterpage.css">
+    <style>
+           body {
+        margin: 0;
+      }
+
+      h2 {
+        margin: 0;
+      }
+
+      .circle-arrow-list {
+        list-style: none;
+      }
+      .circle-arrow-list li {
+        position: relative;
+        padding-left: 2rem;
+        margin-bottom: 10px;
+        padding-top: 5px;
+      }
+
+      .circle-arrow-list li::before {
+        position: absolute;
+        left: 0;
+        top: 0;
+        font-size: 1.5rem;
+        content: "\27A3";
+        color: #013a33;
+      }
+
+      a {
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+      }
+
+      .inner-content {
+        width: 60vw;
+
+        background-color: #f9f9f9;
+        padding: 20px;
+        box-shadow: 5px 5px 10px gray;
+        font-size: 1.2rem;
+      }
+      .inner-content a {
+        color: green;
+      }
+      .quickLinks {
+        background-color: #f9f9f9;
+        border-radius: 10px;
+        width: 30vw;
+        color: rgb(0, 0, 0);
+        max-height: 200px;
+        box-shadow: -5px 5px 10px gray;
+        overflow: hidden;
+      }
+      .quickLinks h2 {
+        text-align: center;
+        background-color: #013a33;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        color: white;
+        padding: 5px;
+      }
+      .quickLinks ul {
+        padding: 10px;
+        margin: 0;
+      }
+      .quickLinks ul li:hover {
+        background-color: rgb(119, 160, 113);
+        color: black;
+        transform: scale(1.05);
+        box-shadow: 0 4px 15px rgba(39, 174, 96, 0.4);
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .about-section {
+        display: flex;
+        justify-content: space-between;
+background-color: white;
+        padding: 20px;
+        color: black;
+      }
+      h1,
+      h2 {
+        padding: 10px 0px;
+       
+      }
+
+      @media (max-width: 768px) {
+        .about-section {
+          font-size: smaller;
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+          justify-content: center;
+          align-items: center;
+        }
+        .inner-content {
+          width: 90vw;
+        }
+        .quickLinks {
+          width: 60vw;
+          color: rgb(0, 0, 0);
+          max-height: 320px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+     <section class="head">
+      <div id="top-section">
+        <div class=" navHead">
+          <header
+            class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-between"
+          >
+            <div class="col-md-3 mb-2 mb-md-0">
+              <ul
+                class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0"
+              >
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Facebook">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      fill="white"
+                      class="bi bi-facebook"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Instagram">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      fill="white"
+                      class="bi bi-instagram"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="LinkedIn">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      fill="white"
+                      class="bi bi-linkedin"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Twitter">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      fill="white"
+                      class="bi bi-twitter-x"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#" aria-label="YouTube">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="23"
+                      height="23"
+                      fill="white"
+                      class="bi bi-youtube"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a
+                    class="nav-link dropdown-toggle navDrop"
+                    href="#"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    English
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">English</a></li>
+                    <li><a class="dropdown-item" href="#">Hindi</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <ul
+              class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0 contactInfo"
+            >
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="tel:1234523"
+                  aria-label="Call us: 1234523"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="white"
+                    class="bi bi-telephone-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" aria-label="fax us:NIT Manipur">
+                  <img src="../photo/fax.png" alt="" height="26px" />
+                </a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="mailto:admin@nitmanipur.ac.in"
+                  aria-label="Email: admin@nitmanipur.ac.in"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="White"
+                    class="bi bi-envelope-at-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2 2A2 2 0 0 0 .05 3.555L8 8.414l7.95-4.859A2 2 0 0 0 14 2zm-2 9.8V4.698l5.803 3.546zm6.761-2.97-6.57 4.026A2 2 0 0 0 2 14h6.256A4.5 4.5 0 0 1 8 12.5a4.49 4.49 0 0 1 1.606-3.446l-.367-.225L8 9.586zM16 9.671V4.697l-5.803 3.546.338.208A4.5 4.5 0 0 1 12.5 8c1.414 0 2.675.652 3.5 1.671"
+                    />
+                    <path
+                      d="M15.834 12.244c0 1.168-.577 2.025-1.587 2.025-.503 0-1.002-.228-1.12-.648h-.043c-.118.416-.543.643-1.015.643-.77 0-1.259-.542-1.259-1.434v-.529c0-.844.481-1.4 1.26-1.4.585 0 .87.333.953.63h.03v-.568h.905v2.19c0 .272.18.42.411.42.315 0 .639-.415.639-1.39v-.118c0-1.277-.95-2.326-2.484-2.326h-.04c-1.582 0-2.64 1.067-2.64 2.724v.157c0 1.867 1.237 2.654 2.57 2.654h.045c.507 0 .935-.07 1.18-.18v.731c-.219.1-.643.175-1.237.175h-.044C10.438 16 9 14.82 9 12.646v-.214C9 10.36 10.421 9 12.485 9h.035c2.12 0 3.314 1.43 3.314 3.034zm-4.04.21v.227c0 .586.227.8.581.8.31 0 .564-.17.564-.743v-.367c0-.516-.275-.708-.572-.708-.346 0-.573.245-.573.791"
+                    />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+
+            <div class="col-md-3 text-end">
+              <ul
+                class="nav col-12 col-md-auto mb-2 mb-md-0 justify-content-center accessibility-controls"
+              >
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="screen-reader-btn"
+                    role="button"
+                    tabindex="0"
+                  >
+                    Screen Reader
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-decrease"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A-
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-reset"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-increase"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A+
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="invert-btn"
+                    role="button"
+                    tabindex="0"
+                    title="Invert Colors"
+                  >
+                    ⬤
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <nav class="navbar searchTab1">
+                    <div class="container-fluid">
+                      <form class="d-flex" role="search">
+                        <input
+                          class="form-control me-2"
+                          type="search"
+                          placeholder="Search"
+                          aria-label="Search"
+                        />
+                        <button class="btn btn-outline-success" type="submit">
+                          Search
+                        </button>
+                      </form>
+                    </div>
+                  </nav>
+                </li>
+              </ul>
+            </div>
+          </header>
+        </div>
+      </div>
+
+      <div id="sticky-nav">
+        <div class="sec2">
+          <nav class="navbar navHead2" id="navBar">
+            <div class="container-fluid">
+              <a class="navbar-brand navDrop" href="#" style="color: white">
+                <img
+                  src="../photo/New Nit Logo (1).png"
+                  alt="nit manipur"
+                  class="NITlogo"
+                  height="150px"
+                />
+              </a>
+              <div class="searchTab">
+                <nav class="navbar searchTab2">
+                  <div class="container-fluid">
+                    <form class="d-flex" role="search">
+                      <input
+                        class="form-control me-2"
+                        type="search"
+                        placeholder="Search"
+                        aria-label="Search"
+                      />
+                      <button class="btn btn-outline-success" type="submit">
+                        Search
+                      </button>
+                    </form>
+                  </div>
+                </nav>
+                <button
+                  class="navbar-toggler navBtn"
+                  type="button"
+                  data-bs-toggle="offcanvas"
+                  data-bs-target="#offcanvasNavbar"
+                  aria-controls="offcanvasNavbar"
+                  aria-label="Toggle navigation"
+                >
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div
+                  class="offcanvas offcanvas-end accnts"
+                  tabindex="-1"
+                  id="offcanvasNavbar"
+                  aria-labelledby="offcanvasNavbarLabel"
+                  style="background-color: #002a28"
+                >
+                  <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                      Accounts
+                    </h5>
+                    <button
+                      type="button"
+                      class="btn-close btn-close-white"
+                      data-bs-dismiss="offcanvas"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                      <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#"
+                          >Webmail</a
+                        >
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">e-office</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">MIS</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">Faculty/Staff login</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+
+         <div class="secL">
+      <nav class="navbar navbar-expand-lg navbar-dark lastNav " aria-label="Tenth navbar example">
+        <div class="container-fluid">
+          <button class="navbar-toggler collapsed navBtn2" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarsExample08" aria-controls="navbarsExample08" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="container-fluid collapse  navbar-collapse justify-content-md-center" id="navbarsExample08">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html" role="button" aria-expanded="false">
+                  Home
+                </a>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  About Us
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../AboutUS/aboutNIT.html">About NIT Manipur</a></li>
+                  <li><a class="dropdown-item" href="../AboutUS/vision1.html">Vision and mission</a></li>
+                  <li><a class="dropdown-item" href="../AboutUS/history1.html">Our History</a></li>
+                  <li><a class="dropdown-item" href="../AboutUS/KeyDoc.html">Key Documents</a></li>
+                  <li><a class="dropdown-item" href="../AboutUS/institute-newsletter.html">Institute newsletter ‘reportage’</a></li>
+                  <li><a class="dropdown-item" href="../AboutUS/NREF.html">NIRF Data</a></li>
+
+
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Administration
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../admin/director1.html">Director</a></li>
+                  <li><a class="dropdown-item" href="../admin/register1.html">Registrar</a></li>
+                  <li><a class="dropdown-item" href="../admin/bog1.html">Board of Governors</a></li>
+                  <li><a class="dropdown-item" href="../admin/building.html">Building and Works Committee</a></li>
+                  <li><a class="dropdown-item" href="../admin/finance.html">Finance Committee</a></li>
+                  <li><a class="dropdown-item" href="../admin/senate.html">Senate</a></li>
+                  <li><a class="dropdown-item" href="../admin/nitcouncil1.html">NIT Council</a></li>
+                  <li><a class="dropdown-item" href="../admin/hod.html">Head Of Department</a></li>
+                  <li><a class="dropdown-item" href="../admin/dean.html">Dean</a></li>
+                  <li><a class="dropdown-item" href="../admin/nitadministration.html">NIT Administration</a></li>
+                  <li><a class="dropdown-item" href="../admin/organisationChart.html">ORGANISATION CHART</a></li>
+                  <li><a class="dropdown-item" href="../admin/officers.html">Officers</a></li>
+                  <li><a class="dropdown-item" href="../admin/grand.html">Grant-in-aid received from MoE</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+                  Academics
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../Academics/academic1.html">Academic Cell</a></li>
+                  <li><a class="dropdown-item" href="../Academics/acacallender.html">Academic Calender</a></li>
+                    <li><a class="dropdown-item" href="../Academics/course_structure.html">Course Structure</a></li>
+                      <li><a class="dropdown-item" href="../Academics/ordinance.html">Ordinance</a></li>
+                        <li><a class="dropdown-item" href="../Academics/syllabus.html">Syllabi</a></li>
+                          <li><a class="dropdown-item" href="../Academics/fee.html">Fee Structure</a></li>
+                            <li><a class="dropdown-item" href="../Academics/time_table.html">Time-Table</a></li>
+                              <li><a class="dropdown-item" href="../Academics/holidayLists.html">Holidays List</a></li>
+                                <li> 
+                                  <div class="btn-group dropend dropDetail">
+                                        <button  class=" btn-secondary dropdown-toggle dropDetailBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Academic Forms
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                          <!-- Dropdown menu links -->
+                                           <li><a class="dropdown-item" href="#">B.Tech</a></li>
+                            <li><a class="dropdown-item" href="#">M.Tech</a></li>
+                              <li><a class="dropdown-item" href="#">M.Sc</a></li>
+                              <li><a class="dropdown-item" href="#">Ph.D</a></li>
+                                        </ul>
+                                      </div>
+                                                                  
+                                </li>
+                                <li><a class="dropdown-item" href="../Academics/library.html">Library</a></li>
+                                  <li><a class="dropdown-item" href="../Academics/NEP2020.html">NEP-2020</a></li>
+                                
+
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Departments
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../allDepartment/civildept/index.html">Civil Engineering</a></li>
+                  <li><a class="dropdown-item" href="../allDepartment/csedept/index.html">Computer Science And Engineering</a></li>
+                  <li><a class="dropdown-item" href="../allDepartment/eedept/index.html">Electrical Engineering</a></li>
+                  <li><a class="dropdown-item" href="../allDepartment/ecedept/index.html">Electronics And Communication Engineering</a></li>
+                  <li><a class="dropdown-item" href="../allDepartment/medept/index.html">Mechanical Engineering</a></li>
+                  <li><a class="dropdown-item" href="../allDepartment/physics/index.html">Physics</a></li>
+                  <li><a class="dropdown-item" href="../allDepartment/chemdept/index.html">Chemistry</a></li>
+                  <li><a class="dropdown-item" href="../allDepartment/mathsdept/index.html">Mathematics</a></li>
+                  <li><a class="dropdown-item" href="../allDepartment/humandept/index.html">Humanities And Social Science</a></li>
+                  <li><a class="dropdown-item" href="../allDepartment/iic/index.html">Institution Innovation Council</a></li>
+                  <li><a class="dropdown-item" href="../allDepartment/visveswar/index.html">Visvesvaraya Scheme</a></li>
+               
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Facilities
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../centralLibrary/index.html">Central Library</a></li>
+                  <li><a class="dropdown-item" href="../nitfacilities/index.html">Facilities at Campus</a></li>
+                  <li><a class="dropdown-item" href="../facilities/game&sports.html">Games And Sports</a></li>
+                  <li><a class="dropdown-item" href="../Academics/hostel.html">Hostel</a></li>
+                  <li><a class="dropdown-item" href="../facilities/nit-infrastructure.html">Infrastructure</a></li>
+                  <li><a class="dropdown-item" href="../placement-training/index.html">Training And Placement</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown"  data-bs-auto-close="outside" aria-expanded="false">
+                  Employees' Corner
+                </a>
+                <ul class="dropdown-menu">
+                  <li>
+                       <div class="btn-group dropend dropDetail">
+                                        <button  class=" btn-secondary dropdown-toggle dropDetailBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                                          APAR Formats
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                          <!-- Dropdown menu links -->
+                                           <li><a class="dropdown-item" href="../EmployeeCorner/APAR-teaching.html">APAR Teaching</a></li>
+                            <li><a class="dropdown-item" href="../EmployeeCorner/APAR-non-teaching.html">APAR Non Teaching</a></li>
+                             
+                                        </ul>
+                                      </div>    
+                
+                  </li>
+                  <li>
+                       <div class="btn-group dropend dropDetail">
+                                        <button  class=" btn-secondary dropdown-toggle dropDetailBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Form
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                          <!-- Dropdown menu links -->
+                                           <li><a class="dropdown-item" href="#">Family Dependency Declraration Form</a></li>
+                                            <li><a class="dropdown-item" href="#">Form-3</a></li>
+                                            <li><a class="dropdown-item" href="#">Honorarium of External Experts</a></li>
+                                            <li><a class="dropdown-item" href="#">LTC Form</a></li>
+                                            
+                                            <li><a class="dropdown-item" href="../EmployeeCorner/leave-form.html">Leave Form And Advance Taken</a></li>
+                             
+                                        </ul>
+                                      </div>    
+                
+                  </li>
+                  <li><a class="dropdown-item" href="../EmployeeCorner/IPR.html">IPR Format</a></li>
+                  <li><a class="dropdown-item" href="#">No Due Certificate</a></li>
+                  <li><a class="dropdown-item" href="../EmployeeCorner/cpda.html">CPDA guideline on expenditure</a></li>
+                  <li><a class="dropdown-item" href="../EmployeeCorner/basic-approval.html">Basic Approval Form <br> For Purchase Of Equipemnt</a></li>
+                  <li><a class="dropdown-item" href="../EmployeeCorner/transfer.html">Transfers And Postings</a></li>
+                  <li><a class="dropdown-item" href="../EmployeeCorner/tour.html">Tours And Travels</a></li>
+              
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Students' Corner
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../StudentCorner/convocation.html">Convocation</a></li>
+                  <li><a class="dropdown-item" href="#">Students Journal</a></li>
+                </ul>
+              </li>
+
+          
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown"  data-bs-auto-close="outside" aria-expanded="false">
+                  Outreach Activities
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="conferencesWorkshops.html">Conferences and Workshops </a></li>
+                   <li>
+                       <div class="btn-group dropend dropDetail">
+                                        <button  class=" btn-secondary dropdown-toggle dropDetailBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                                          CBDE
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                          <!-- Dropdown menu links -->
+                                           <li><a class="dropdown-item" href="CapacityBuildingProg.html">Capacity Building Prog. </a></li>
+                                           <li><a class="dropdown-item" href="#">CBDE Tripartite Agreement<br> MMTTC NIT Manipur </a></li>
+                           
+                             
+                                        </ul>
+                                      </div>    
+                
+                  </li>
+                  <li><a class="dropdown-item" href="UBA.html">UBA</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="#">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+      </div>
+      
+      <!-- SPACER: This prevents content jumping -->
+      <div id="sticky-nav-spacer"></div>
+    </section>
+    <section class="about-section">
+      <div class="inner-content">
+        <div class="box1">
+          <a href="">PROGRAME MENTORS</a> |
+          <a href="">DEPT. FACULTY COORDINATORS </a>|<a href=""
+            >COMMITTEE MEMBERS</a
+          >
+        </div>
+        <h1>
+          CONCEPT NOTE ON CAPACITY BUILDING FOR DESIGN AND ENTREPRENEURSHIP
+        </h1>
+        <div class="box2">
+          <h2>Introduction:</h2>
+          <p>
+            National Education Policy 2020 aims at transforming the education
+            system in the country. It also places a strong emphasis on fostering
+            a culture of innovation; promote an entrepreneurial spirit and
+            provide a conducive environment for students to develop innovative
+            solutions to real-world problems within the education system.
+            <br /><br />
+            Design thinking is a problem-solving approach that encourages
+            creative and innovative solutions to complex challenges. It focuses
+            on understanding the needs and perspectives of end-users and
+            applying a user-centric, empathetic, and iterative approach to
+            arrive at effective solutions. In the context of education, design
+            thinking encourages educators to create learner-centered curricula,
+            teaching methods, and assessments that cater to individual needs and
+            foster critical thinking, problem-solving, and creativity.
+            <br /><br />
+            Accordingly, a capacity building program for faculty and HEIs is
+            being started on Design and Entrepreneurship under the aegis of
+            Malaviya Mission Teacher Training Programme (MMTTP) to address the
+            key elements of NEP with a specific focus on design and
+            entrepreneurship development.
+          </p>
+        </div>
+        <div class="box3">
+          <h2>Objective & Approach:</h2>
+          <p>
+            The objective of the Capacity Building for Design and
+            Entrepreneurship program is to enhance the capacity of faculty and
+            HEIs for creative transformation with a specific focus towards
+            design and entrepreneurship development.
+            <br /><br />
+            It will be achieved through 1-1 mentoring of faculty and promoting
+            generative dialogue among faculty, student teams and HEI partners by
+            a pool of expert mentors. Each participating HEI will be assigned a
+            maximum of three mentors for a period of two years. Each mentor will
+            devote about 40 person days to mentor 8-10 faculty members and an
+            equivalent number of student teams from 3rd and 4th year UG, 2nd
+            year PG and advanced years of PhD for one year. The nodal center for
+            the program (Malaviya Mission Teacher Training Centre, IIITDM
+            Kancheepuram) will manage the selection of HEIs and mentors,
+            allocate mentors to HEIs, conduct curated webinars to share best
+            practices and resource material, monitor progress, and disburse
+            honorarium to the mentors. There will be no separate non-recurring
+            or recurring grant given to the HEIs. The first phase of the program
+            will target 50 promising HEIs for a period of two years (2024-26).
+          </p>
+        </div>
+        <div class="box4">
+          <h2>Eligibility Criteria:</h2>
+          <p>
+            The eligibility criteria for Public funded HEIs to apply for this
+            program are as follows:
+          </p>
+          <ol>
+            <li>
+              The public funded HEI must be in the top 200 in the NIRF ranking
+              2022 & 2023 in any of the NIRF categories
+            </li>
+            <li>
+              The HEI must be enrolled in the National Innovation & Startup
+              Policy and allocated funds to the tune of atleast 1% of their
+              annual operating expenditure towards student innovation
+            </li>
+            <li>
+              The HEI must have atleast three academic departments offering UG,
+              PG and PhD programs, with potential for developing a
+              multidisciplinary foundation for UG programs
+            </li>
+          </ol>
+        </div>
+        <div class="box5">
+          <h2>Scope of Work:</h2>
+          <p>
+            The participating HEIs are expected to leverage the program to
+            intensify their design and entrepreneurship initiatives as enshrined
+            in NEP, 2020 by making the following key interventions:
+          </p>
+          <ol>
+            <li>
+              Create common slots in the curriculum and academic calendar for
+              UG, PG and PhD programs in atleast three departments (3 hrs per
+              week + 3 days per semester for a hackathon + 3 weeks in a year for
+              field work) from the academic year 2024-25
+            </li>
+            <li>
+              he common slot of 3 hrs per week may be used to
+              <ol>
+                <li>
+                  Introduce a sequence of service learning or product design
+                  courses, one in each semester for the first and second year UG
+                  students, and 1st year PG and PhD students. The HEIs may
+                  redesign existing courses or create new ones. The courses must
+                  strictly follow the pedagogy of learning-by-doing (individual
+                  and group), continuous assessment of activities, and promote
+                  empathy and discovery of real-world problems
+                </li>
+                <li>
+                  Introduce open electives focused on specific domains to
+                  encourage promising teams of students in their 3rd and 4th
+                  year UG or 2nd year PG or advanced years in PhD to pursue
+                  detailed design, prototyping and entrepreneurial activities.
+                  Involving PG and PhD students in the initiative is intended to
+                  not only help sharpen research, but also encourage
+                  commercialisation and prepare the next generation of faculty
+                </li>
+              </ol>
+            </li>
+            <li>
+              Identify and nominate 25-30 faculty members each year for the
+              mentoring program. This cohort of faculty may be motivated and
+              incentivised to
+              <ol>
+                <li>
+                  Participate in 1-1 mentoring sessions and conversations with
+                  expert mentors to enhance capacity for creative transformation
+                </li>
+                <li>
+                  Identify and co-mentor 15-20 promising student teams (average
+                  size 4) in the 3rd/4th year UG or 2nd year PG or advanced
+                  years of PhD (item 1.b). The teams may be encouraged to have a
+                  mix of students from different years and branches of study
+                  depending on the topic of interest
+                </li>
+                <li>
+                  Handle courses in the common slot and facilitate
+                  learning-by-doing for approximately 1400 students from 1st and
+                  2nd year UG, 1st year PG and PhD [ IV (2) (a) above]
+                </li>
+              </ol>
+            </li>
+            <li>
+              Allocate appropriate amount of innovation fund to support the
+              18-20 promising student teams to pursue product design and
+              entrepreneurship each year [IV (2) (b) above ], and create the
+              infrastructure to support learning-by-doing [ IV (2) (a) above]
+            </li>
+            <li>
+              Identify local partners - industry, government organizations and
+              NGOs - to mobilize additional resources and create learning
+              opportunities for faculty and students [ IV (2) (a) & (b) above]
+              Create a governance structure with adequate leadership oversight
+              to fast- track implementation of the program and monitor the
+              progress
+            </li>
+          </ol>
+          <p>
+            If done in the right spirit, the above interventions can improve
+            learning outcomes for students, research outcomes for faculty, and
+            realization of NEP vision in the HEI.
+          </p>
+        </div>
+        <div class="box6">
+          <h2>Nodal Centre:</h2>
+          <ul>
+          <li>Capacity Building Program on Design and Entrepreneurship, </li> 
+
+<li> Malaviya Mission Teacher Training Centre (MMTTC),</li>
+
+ <li>Indian Institute of Information Technology Design & Manufacturing (IIITDM) Kancheepuram,</li>
+
+<li>Melakottaiyur Village, Off Vandalur-Kelambakkam Road, Nellikuppam Road,</li>
+
+<li>Chennai, Tamil Nadu 600127</li>
+
+<li>Contact Information:
+For inquiries and clarifications, please email to: <a href="">mmttc-cbfi-info@iiitdm.ac.in</a>  </li>
+          </ul>
+        </div>
+      </div>
+      <div class="quickLinks">
+        <h2>Quick Links</h2>
+        <ul class="circle-arrow-list">
+          <li><a href="#">Conferences and Workshops </a></li>
+          <li><a href="#">CBDE</a></li>
+          <li><a href="#">UBA</a></li>
+          
+        </ul>
+      </div>
+    </section>
+
+
+    <div class="last">
+      <div class="container-fluid">
+        <footer>
+          <div class="row">
+            <div class="col-6 col-md-2 mb-3">
+              <h5>Important Links</h5>
+              <ul class="nav flex-column">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0"
+                    >Important Institute in India</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="https://dst.gov.in/" class="nav-link p-0">DST</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="https://www.aicte.gov.in/" class="nav-link p-0">AICTE</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">CAT</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">JAM</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="https://nitmanipur.ac.in/DisplayPage.aspx?page=gi" class="nav-link p-0">Other NIT's</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">MoE</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">GATE</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="https://www.ugc.gov.in/jobportal/ErrorPage/ErrorPage/index?code=404" class="nav-link p-0">UGC Academic Job Portal</a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-1 mb-3">
+              <h5>Website Policies</h5>
+              <ul class="nav flex-column">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">About Us</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Sitemap</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Webmail</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Teacher</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Archive</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Events</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Gallery</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Contact</a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-2 mb-3">
+              <h5>Support</h5>
+              <ul class="nav flex-column">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Current Students</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Faculty/Staff</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Alumni</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Scholarship</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Documentation</a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-1 mb-3">
+              <h5>Quick Links</h5>
+              <ul class="nav flex-column">
+                <li class="nav-item mb-2">
+                  <a href="https://josaa.nic.in/" class="nav-link p-0">JoSAA-2025</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="https://csab.nic.in/" class="nav-link p-0">CSAB-2025</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="https://ccmt.admissions.nic.in/" class="nav-link p-0">CCMT-2025</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="https://ccmn.admissions.nic.in/" class="nav-link p-0">CCMN-2025</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">MIS Login</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0">Guideline on</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0"
+                    >Information Security Practices</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0"
+                    >The sexual harassment of women at workplace,Art</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="col-md-5 offset-md-1 mb-3">
+              <h5>Get In Touch</h5>
+              <div class="d-flex flex-column flex-sm-row w-100 gap-2">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25610.280287484427!2d93.89190788657771!3d24.833304317935617!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x37492882674dc4bf%3A0x9d4548feb7e9541d!2sNational%20Institute%20of%20Technology%2C%20Manipur!5e1!3m2!1sen!2sin!4v1761021556952!5m2!1sen!2sin"
+                  width="100%"
+                  height="200"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                >
+                </iframe>
+              </div>
+              <p>📍 Langol, Imphal-795004, Manipur</p>
+              <p>✉️ admin@nitmanipur.ac.in</p>
+              <p>📞 0385-2445812 | 0385-2413031</p>
+            </div>
+          </div>
+          <div
+            class="d-flex flex-column flex-sm-row justify-content-between pt-4 mt-2 border-top"
+          >
+            <div id="clock"></div>
+            <p>© 2026 NIT Manipur. All rights reserved.</p>
+            <ul class="list-unstyled d-flex">
+              <li class="nav-item">
+                <a class="nav-link navHover" href="#" aria-label="Facebook">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="white"
+                    class="bi bi-facebook"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link navHover" href="#" aria-label="Instagram">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="white"
+                    class="bi bi-instagram"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link navHover" href="#" aria-label="LinkedIn">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="white"
+                    class="bi bi-linkedin"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link navHover" href="#" aria-label="Twitter">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="white"
+                    class="bi bi-twitter-x"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" aria-label="YouTube">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="white"
+                    class="bi bi-youtube"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+                    />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <div id="sr-notification"></div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+   
+   <script src="../masterpage.js"></script>
+  </body>
+</html>

@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIT Manipur - Official Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #013A33;
+  color: white;
+  font-size: 100%;
+  transition: font-size 0.3s ease;
+}
+
+body.inverted {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+body.inverted img, body.inverted svg {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+.mainBody {
+  min-height: 600px;
+  padding: 100px 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #013A33 0%, #005544 100%);
+}
+
+.mainBody h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.navHead {
+  background-color: #002a28;
+  z-index: 200;
+  position: relative;
+}
+
+.navHead2 .container-fluid{
+  flex-wrap: nowrap;
+}
+
+#top-section {
+  position: relative;
+  z-index: 200;
+}
+
+#sticky-nav {
+  z-index: 150;
+  transition: all 0.3s ease;
+  background-color: rgba(255, 255, 255, 0);
+}
+
+#sticky-nav.fixed {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.nav-link {
+  padding: 10px;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.nav-link:hover {
+  background-color: #006A58;
+  color: white;
+  transform: scale(1.05);
+}
+
+#navBar {
+  background-color: rgba(0, 0, 0, 0.258);
+  transition: background-color 0.3s ease;
+}
+
+#navBar.sticky {
+  background-color: #004d44;
+}
+
+.navBtn  {
+  background-color: white;
+}
+.navBtn2{
+  background-color: black;
+}
+
+@media (max-width: 470px) {
+  .NITlogo {
+    height: 100px !important;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navDrop:hover {
+  color: rgb(255, 255, 255);
+}
+
+.secL {
+  background-color: rgba(0, 0, 0, 0.258);
+  box-shadow: 0 6px 10px -2px rgba(0, 0, 0, 0.8);
+}
+
+.searchTab1 {
+  display: none;
+}
+
+
+
+@media (max-width: 705px) {
+  .searchTab2 {
+    display: none;
+  }
+  .searchTab1 {
+    display: flex;
+  }
+}
+
+.dropDetail {
+  padding: var(--bs-dropdown-item-padding-y) var(--bs-dropdown-item-padding-x);
+}
+
+.dropDetailBtn {
+  border: none;
+  background-color: white;
+  width: 100%;
+  text-align: left;
+}
+
+.dropDetailBtn:hover {
+  background-color: #006A58;
+  color: white;
+}
+
+.dropdown-item:hover {
+  background-color: #006A58;
+  color: white;
+}
+
+.dropdown-menu {
+  z-index: 1030;
+}
+
+svg:hover {
+  opacity: 0.8;
+}
+
+.searchTab {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.last {
+  background-color: #002a28;
+  color: white;
+  padding: 20px 0;
+}
+
+.last a {
+  color: #aaa;
+  transition: color 0.3s;
+}
+
+.last a:hover {
+  color: white;
+}
+
+.imgicon {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+}
+
+.accessibility-controls {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.accessibility-btn {
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: all 0.3s;
+  user-select: none;
+}
+
+.accessibility-btn:hover {
+  background-color: #006A58;
+  transform: scale(1.1);
+}
+
+.accessibility-btn.active {
+  background-color: #27ae60;
+  color: white;
+  font-weight: bold;
+}
+
+.contactInfo .nav-item {
+  position: relative;
+}
+
+.contactInfo .nav-link::after {
+  content: attr(aria-label);
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #222;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 1000;
+}
+
+.contactInfo .nav-link:hover::after,
+.contactInfo .nav-link:focus::after {
+  opacity: 1;
+}
+
+#sr-notification {
+  position: fixed;
+  top: 90px;
+  right: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  z-index: 10000;
+  font-size: 16px;
+  max-width: 350px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+#sr-notification.show {
+  opacity: 1;
+}
+
+.sr-reading {
+  background-color: rgba(52, 152, 219, 0.3) !important;
+  outline: 2px solid #3498db !important;
+  outline-offset: 2px;
+}
+
+#clock {
+  font-size: 14px;
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .mainBody h1 {
+    font-size: 1.8rem;
+  }
+  
+  #sr-notification {
+    right: 10px;
+    left: 10px;
+    max-width: calc(100% - 20px);
+  }
+}
+
+.offcanvas-body{
+  background-color: rgb(255, 255, 255);
+  
+}
+.offcanvas-header h5{
+  color: white;
+
+}
+
+.offcanvas-body .nav-link{
+  color: black;
+}
+    </style>
+</head>
+<body>
+   <section class="head">
+   
+  <div id="top-section">
+    <div class="container-fluid navHead">
+      <header class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-between py-3">
+        <div class="col-md-3 mb-2 mb-md-0">
+          <ul class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0">
+            <li class="nav-item">
+              <a class="nav-link navHover" href="#" aria-label="Facebook">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="white" class="bi bi-facebook" viewBox="0 0 16 16">
+                  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+                </svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link navHover" href="#" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="white" class="bi bi-instagram" viewBox="0 0 16 16">
+                  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                </svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link navHover" href="#" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="white" class="bi bi-linkedin" viewBox="0 0 16 16">
+                  <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+                </svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link navHover" href="#" aria-label="Twitter">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="white" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                  <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+                </svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" aria-label="YouTube">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="white" class="bi bi-youtube" viewBox="0 0 16 16">
+                  <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
+                </svg>
+              </a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle navDrop" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                English
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">English</a></li>
+                <li><a class="dropdown-item" href="#">Hindi</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        
+        <ul class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0 contactInfo">
+          <li class="nav-item">
+            <a class="nav-link" href="tel:1234523" aria-label="Call us: 1234523">
+              <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="white" class="bi bi-telephone-fill" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+              </svg>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" aria-label="fax us:NIT Manipur">
+              <img src="../photo/fax.png" alt="" height="26px" >
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="mailto:admin@nitmanipur.ac.in" aria-label="Email: admin@nitmanipur.ac.in">
+              <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="White" class="bi bi-envelope-at-fill" viewBox="0 0 16 16">
+                <path d="M2 2A2 2 0 0 0 .05 3.555L8 8.414l7.95-4.859A2 2 0 0 0 14 2zm-2 9.8V4.698l5.803 3.546zm6.761-2.97-6.57 4.026A2 2 0 0 0 2 14h6.256A4.5 4.5 0 0 1 8 12.5a4.49 4.49 0 0 1 1.606-3.446l-.367-.225L8 9.586zM16 9.671V4.697l-5.803 3.546.338.208A4.5 4.5 0 0 1 12.5 8c1.414 0 2.675.652 3.5 1.671"/>
+                <path d="M15.834 12.244c0 1.168-.577 2.025-1.587 2.025-.503 0-1.002-.228-1.12-.648h-.043c-.118.416-.543.643-1.015.643-.77 0-1.259-.542-1.259-1.434v-.529c0-.844.481-1.4 1.26-1.4.585 0 .87.333.953.63h.03v-.568h.905v2.19c0 .272.18.42.411.42.315 0 .639-.415.639-1.39v-.118c0-1.277-.95-2.326-2.484-2.326h-.04c-1.582 0-2.64 1.067-2.64 2.724v.157c0 1.867 1.237 2.654 2.57 2.654h.045c.507 0 .935-.07 1.18-.18v.731c-.219.1-.643.175-1.237.175h-.044C10.438 16 9 14.82 9 12.646v-.214C9 10.36 10.421 9 12.485 9h.035c2.12 0 3.314 1.43 3.314 3.034zm-4.04.21v.227c0 .586.227.8.581.8.31 0 .564-.17.564-.743v-.367c0-.516-.275-.708-.572-.708-.346 0-.573.245-.573.791"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+        
+        <div class="col-md-3 text-end">
+          <ul class="nav col-12 col-md-auto mb-2 mb-md-0 justify-content-center accessibility-controls">
+            <li class="nav-item">
+              <div class="nav-link navDrop accessibility-btn" id="screen-reader-btn" role="button" tabindex="0">Screen Reader</div>
+            </li>
+            <li class="nav-item">
+              <div class="nav-link navDrop accessibility-btn" id="font-decrease" role="button" tabindex="0">A-</div>
+            </li>
+            <li class="nav-item">
+              <div class="nav-link navDrop accessibility-btn" id="font-reset" role="button" tabindex="0">A</div>
+            </li>
+            <li class="nav-item">
+              <div class="nav-link navDrop accessibility-btn" id="font-increase" role="button" tabindex="0">A+</div>
+            </li>
+            <li class="nav-item">
+              <div class="nav-link navDrop accessibility-btn" id="invert-btn" role="button" tabindex="0" title="Invert Colors">⬤</div>
+            </li>
+            <li class="nav-item">
+              <nav class="navbar  searchTab1">
+                <div class="container-fluid">
+                  <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                  </form>
+                </div>
+              </nav>
+            </li>
+          </ul>
+        </div>
+      </header>
+    </div>
+  </div>
+
+  <div id="sticky-nav">
+    <div class="sec2">
+      <nav class="navbar navHead2" id="navBar">
+        <div class="container-fluid">
+          <a class="navbar-brand navDrop" href="#" style="color:white;">
+            <img src="../photo/New Nit Logo (1).png" alt="nit manipur" class="NITlogo" height="150px">
+            
+          </a>
+          <div class="searchTab">
+            <nav class="navbar  searchTab2">
+              <div class="container-fluid">
+                <form class="d-flex" role="search">
+                  <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                  <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+              </div>
+            </nav>
+            <button class="navbar-toggler navBtn" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end accnts" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel" style="background-color: #002a28;">
+              <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Accounts</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+              </div>
+              <div class="offcanvas-body">
+                <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                  <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="#">Webmail</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">e-office</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">MIS</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Faculty/Staff login</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <div class="secL">
+      <nav class="navbar navbar-expand-lg navbar-dark lastNav">
+        <div class="container-fluid">
+          <button class="navbar-toggler navBtn2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample08" aria-controls="navbarsExample08" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="container-fluid collapse navbar-collapse justify-content-md-center" id="navbarsExample08">
+           <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="./" role="button" aria-expanded="false">
+                  Home
+                </a>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  About Us
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">About NIT Manipur</a></li>
+                  <li><a class="dropdown-item" href="./AboutUS/vision1.html">Vision and mission</a></li>
+                  <li><a class="dropdown-item" href="./AboutUS/history1.html">Our History</a></li>
+                  <li><a class="dropdown-item" href="#">Key Documents</a></li>
+                  <li><a class="dropdown-item" href="#">Institute newsletter ‘reportage’</a></li>
+                  <li><a class="dropdown-item" href="#">NIRF Data</a></li>
+
+
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Administration
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="./admin/director1.html">Director</a></li>
+                  <li><a class="dropdown-item" href="./admin/register1.html">Registrar</a></li>
+                  <li><a class="dropdown-item" href="./admin/finance.html">Finance Committee</a></li>
+                  <li><a class="dropdown-item" href="./admin/building.html">Building and Works Committee</a></li>
+                  <li><a class="dropdown-item" href="./admin/bog1.html">Board of Governors</a></li>
+                  <li><a class="dropdown-item" href="./admin/senate.html">Senate</a></li>
+                  <li><a class="dropdown-item" href="./admin/nitcouncil1.html">NIT Council</a></li>
+                  <li><a class="dropdown-item" href="./admin/hod.html">Head Of Department</a></li>
+                  <li><a class="dropdown-item" href="./admin/dean.html">Dean</a></li>
+                  <li><a class="dropdown-item" href="./admin/nitadministration.html">NIT Administration</a></li>
+                  <li><a class="dropdown-item" href="#">ORGANISATION CHART</a></li>
+                  <li><a class="dropdown-item" href="./admin/officers.html">Officers</a></li>
+                  <li><a class="dropdown-item" href="./admin/grand.html">Grant-in-aid received from MoE</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+                  Accademics
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="./Academics/academic1.html">Academic Cell</a></li>
+                  <li><a class="dropdown-item" href="./Academics/acacallender.html">Academic Calender</a></li>
+                    <li><a class="dropdown-item" href="./Academics/course_structure.html">Course Structure</a></li>
+                      <li><a class="dropdown-item" href="./Academics/ordinance.html">Ordinance</a></li>
+                        <li><a class="dropdown-item" href="./Academics/syllabus.html">Syllabi</a></li>
+                          <li><a class="dropdown-item" href="./Academics/free.html">Fee Structure</a></li>
+                            <li><a class="dropdown-item" href="./Academics/time_table.html">Time-Table</a></li>
+                              <li><a class="dropdown-item" href="#">Holidays List</a></li>
+                                <li> 
+                                  <div class="btn-group dropend dropDetail">
+                                        <button  class=" btn-secondary dropdown-toggle dropDetailBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Academic Forms
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                          <!-- Dropdown menu links -->
+                                           <li><a class="dropdown-item" href="#">B.tech</a></li>
+                            <li><a class="dropdown-item" href="#">M.Tech</a></li>
+                              <li><a class="dropdown-item" href="#">M.Sc</a></li>
+                              <li><a class="dropdown-item" href="#">PhD</a></li>
+                                        </ul>
+                                      </div>
+                                                                  
+                                </li>
+                                <li><a class="dropdown-item" href="#">Library</a></li>
+                                  <li><a class="dropdown-item" href="#">NEP-2020</a></li>
+                                
+
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Departments
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Civil Engineering</a></li>
+                  <li><a class="dropdown-item" href="#">Computer Science And Engineering</a></li>
+                  <li><a class="dropdown-item" href="#">Electrical Engineering</a></li>
+                  <li><a class="dropdown-item" href="#">Electronics And Communication Engineering</a></li>
+                  <li><a class="dropdown-item" href="#">Mechanical Engineering</a></li>
+                  <li><a class="dropdown-item" href="#">Physics</a></li>
+                  <li><a class="dropdown-item" href="#">Chemistry</a></li>
+                  <li><a class="dropdown-item" href="#">Mathematics</a></li>
+                  <li><a class="dropdown-item" href="#">Humanities And Social Science</a></li>
+                  <li><a class="dropdown-item" href="#">Institution Innovation Council</a></li>
+                  <li><a class="dropdown-item" href="#">Visvesvaraya Scheme</a></li>
+               
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Facilities
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="./centralLibrary/new.html">Central Library</a></li>
+                  <li><a class="dropdown-item" href="#">Facilities and Campus</a></li>
+                  <li><a class="dropdown-item" href="#">Games And Sports</a></li>
+                  <li><a class="dropdown-item" href="#">Hostel</a></li>
+                  <li><a class="dropdown-item" href="#">Infrastructure</a></li>
+                  <li><a class="dropdown-item" href="#">Training And Placement</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown"  data-bs-auto-close="outside" aria-expanded="false">
+                  Employee's Corner
+                </a>
+                <ul class="dropdown-menu">
+                  <li>
+                       <div class="btn-group dropend dropDetail">
+                                        <button  class=" btn-secondary dropdown-toggle dropDetailBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                                          APAR Formats
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                          <!-- Dropdown menu links -->
+                                           <li><a class="dropdown-item" href="#">APAR Teaching</a></li>
+                            <li><a class="dropdown-item" href="#">APAR Non Teaching</a></li>
+                             
+                                        </ul>
+                                      </div>    
+                
+                  </li>
+                  <li>
+                       <div class="btn-group dropend dropDetail">
+                                        <button  class=" btn-secondary dropdown-toggle dropDetailBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                                          Form
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                          <!-- Dropdown menu links -->
+                                           <li><a class="dropdown-item" href="#">Family Dependency Declraration Form</a></li>
+                                            <li><a class="dropdown-item" href="#">Form-3</a></li>
+                                            <li><a class="dropdown-item" href="#">Honorarium of External Experts</a></li>
+                                            <li><a class="dropdown-item" href="#">LTC Form</a></li>
+                                            <li><a class="dropdown-item" href="#">Form</a></li>
+                                            <li><a class="dropdown-item" href="#">Leave Form And Advance Taken</a></li>
+                             
+                                        </ul>
+                                      </div>    
+                
+                  </li>
+                  <li><a class="dropdown-item" href="#">IPR Format</a></li>
+                  <li><a class="dropdown-item" href="#">No Due Certificate</a></li>
+                  <li><a class="dropdown-item" href="#">CPDA guideline on expenditure</a></li>
+                  <li><a class="dropdown-item" href="#">Basic Approval Form <br> For Purchase Of Equipemnt</a></li>
+                  <li><a class="dropdown-item" href="#">Transfer And Postings</a></li>
+                  <li><a class="dropdown-item" href="#">Tour And Travels</a></li>
+              
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Students Corner
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Convocation</a></li>
+                  <li><a class="dropdown-item" href="#">Students Journal</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Gallery
+                </a>
+                
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Outreach Activities
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Activity1</a></li>
+                  <li><a class="dropdown-item" href="#">Activity2</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="#">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  </section>
+
+  <section class="mainBody">
+    <h1>Welcome to NIT Manipur</h1>
+  </section>
+
+  <div class="last">
+    <div class="container-fluid">
+      <footer >
+        <div class="row">
+           <div class="col-6 col-md-2 mb-3">
+            <h5>Important Links</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Important Institute in India</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">DST</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">AICTE</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">CAT</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">JAM</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Other NIT's</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">MoE</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">GATE</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">UGC Academic Job Portal</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-1 mb-3">
+            <h5>Website Policies</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">About Us</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Sitemap</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Webmail</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Teacher</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Archive</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Events</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Gallery</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-2 mb-3">
+            <h5>Support</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Current Students</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Faculty/Staff</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Alumni</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Scholarship</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Documentation</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-1 mb-3">
+            <h5>Quick Links</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">JoSAA-2025</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">CSAB-2025</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">CCMT-2025</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">CCMN-2025</a></li>
+              <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">MIS Login</a></li>
+                <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Guideline on</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Information Security Practices</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">The sexual harassment of women at workplace,Art</a></li>
+                     
+            </ul>
+          </div>
+          
+          <div class="col-md-5 offset-md-1 mb-3">
+            <h5>Get In Touch</h5>
+            <div class="d-flex flex-column flex-sm-row w-100 gap-2">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25610.280287484427!2d93.89190788657771!3d24.833304317935617!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x37492882674dc4bf%3A0x9d4548feb7e9541d!2sNational%20Institute%20of%20Technology%2C%20Manipur!5e1!3m2!1sen!2sin!4v1761021556952!5m2!1sen!2sin"
+                width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <p>📍 Langol, Imphal-795004, Manipur</p>
+            <p>✉️ admin@nitmanipur.ac.in</p>
+            <p>📞 0385-2445812 | 0385-2413031</p>
+          </div>
+        </div>
+
+        <div class="d-flex flex-column flex-sm-row justify-content-between pt-4 mt-2 border-top">
+          <div id="clock"></div>
+          <p>© 2025 NIT Manipur. All rights reserved.</p>
+          <ul class="list-unstyled d-flex">
+             <li class="nav-item">
+              <a class="nav-link navHover" href="#" aria-label="Facebook">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="white" class="bi bi-facebook" viewBox="0 0 16 16">
+                  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+                </svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link navHover" href="#" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="white" class="bi bi-instagram" viewBox="0 0 16 16">
+                  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                </svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link navHover" href="#" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="white" class="bi bi-linkedin" viewBox="0 0 16 16">
+                  <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+                </svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link navHover" href="#" aria-label="Twitter">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="white" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                  <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+                </svg>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" aria-label="YouTube">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="white" class="bi bi-youtube" viewBox="0 0 16 16">
+                  <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <div id="sr-notification"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script>
+// Sticky Navigation
+window.addEventListener('scroll', function() {
+    const navbar = document.getElementById('navBar');
+    const stickyNav = document.getElementById('sticky-nav');
+    const topSection = document.getElementById('top-section');
+    
+    const topSectionHeight = topSection ? topSection.offsetHeight : 0;
+    
+    if (window.pageYOffset > topSectionHeight) {
+        navbar.classList.add('sticky');
+        stickyNav.style.position = 'fixed';
+        stickyNav.style.top = '0';
+        stickyNav.style.width = '100%';
+        stickyNav.style.zIndex = '1000';
+    } else {
+        navbar.classList.remove('sticky');
+        stickyNav.style.position = 'relative';
+    }
+});
+
+// Clock
+function updateClock() {
+    const clockElement = document.getElementById('clock');
+    if (clockElement) {
+        const now = new Date();
+        const options = { 
+            weekday: 'short', 
+            year: 'numeric', 
+            month: 'short', 
+            day: 'numeric',
+            hour: '2-digit',
+            minute: '2-digit'
+        };
+        clockElement.textContent = now.toLocaleDateString('en-US', options);
+    }
+}
+setInterval(updateClock, 1000);
+updateClock();
+
+// Font Size Controls
+let currentFontSize = parseInt(localStorage.getItem('fontSize')) || 100;
+applyFontSize();
+
+function applyFontSize() {
+    document.documentElement.style.fontSize = currentFontSize + '%';
+    localStorage.setItem('fontSize', currentFontSize);
+}
+
+document.getElementById('font-increase').addEventListener('click', function() {
+    if (currentFontSize < 150) {
+        currentFontSize += 10;
+        applyFontSize();
+        this.classList.add('active');
+        setTimeout(() => this.classList.remove('active'), 300);
+    }
+});
+
+document.getElementById('font-decrease').addEventListener('click', function() {
+    if (currentFontSize > 80) {
+        currentFontSize -= 10;
+        applyFontSize();
+        this.classList.add('active');
+        setTimeout(() => this.classList.remove('active'), 300);
+    }
+});
+
+document.getElementById('font-reset').addEventListener('click', function() {
+    currentFontSize = 100;
+    applyFontSize();
+    this.classList.add('active');
+    setTimeout(() => this.classList.remove('active'), 300);
+});
+
+// Color Inversion
+let isInverted = localStorage.getItem('inverted') === 'true';
+if (isInverted) {
+    document.body.classList.add('inverted');
+    document.getElementById('invert-btn').classList.add('active');
+}
+
+document.getElementById('invert-btn').addEventListener('click', function() {
+    isInverted = !isInverted;
+    document.body.classList.toggle('inverted');
+    this.classList.toggle('active');
+    localStorage.setItem('inverted', isInverted);
+});
+
+// Screen Reader Functionality
+let ttsEnabled = false;
+let currentUtterance = null;
+const speechSynthesis = window.speechSynthesis;
+
+function showNotification(message, type = 'info') {
+    const notification = document.getElementById('sr-notification');
+    const colors = {
+        'success': 'linear-gradient(135deg, #11998e 0%, #38ef7d 100%)',
+        'error': 'linear-gradient(135deg, #eb3349 0%, #f45c43 100%)',
+        'warning': 'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
+        'info': 'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)'
+    };
+    
+    notification.style.background = colors[type] || colors['info'];
+    notification.textContent = message;
+    notification.classList.add('show');
+    
+    setTimeout(() => {
+        notification.classList.remove('show');
+    }, 4000);
+}
+
+function speak(text) {
+    if (!text || text.length === 0) return;
+    
+    if (speechSynthesis.speaking) {
+        speechSynthesis.cancel();
+    }
+    
+    text = text.replace(/\s+/g, ' ').trim();
+    if (text.length > 300) {
+        text = text.substring(0, 300);
+    }
+    
+    currentUtterance = new SpeechSynthesisUtterance(text);
+    currentUtterance.rate = 1.0;
+    currentUtterance.pitch = 1.0;
+    currentUtterance.volume = 1.0;
+    currentUtterance.lang = 'en-US';
+    
+    speechSynthesis.speak(currentUtterance);
+}
+
+function enableScreenReader() {
+    const readableSelectors = 'p, h1, h2, h3, h4, h5, h6, li, button, a, label, span, .dropdown-item, .nav-link';
+    const elements = document.querySelectorAll(readableSelectors);
+    
+    elements.forEach(element => {
+        if (element.id === 'screen-reader-btn') return;
+        
+        element.addEventListener('mouseenter', function() {
+            if (!ttsEnabled) return;
+            
+            let text = '';
+            if (this.getAttribute('aria-label')) {
+                text = this.getAttribute('aria-label');
+            } else if (this.alt) {
+                text = this.alt;
+            } else {
+                text = this.textContent.trim();
+            }
+            
+            if (text.length > 2) {
+                this.classList.add('sr-reading');
+                speak(text);
+            }
+        });
+        
+        element.addEventListener('mouseleave', function() {
+            this.classList.remove('sr-reading');
+        });
+    });
+}
+
+document.getElementById('screen-reader-btn').addEventListener('click', function() {
+    ttsEnabled = !ttsEnabled;
+    this.classList.toggle('active');
+    
+    if (ttsEnabled) {
+        this.textContent = '🔊 Screen Reader ON';
+        enableScreenReader();
+        showNotification('🔊 Screen Reader Enabled - Hover over text to hear it read aloud', 'success');
+        speak('Screen Reader enabled. Hover over any text to hear it read aloud.');
+    } else {
+        this.textContent = 'Screen Reader';
+        showNotification('🔇 Screen Reader Disabled', 'info');
+        if (speechSynthesis.speaking) {
+            speechSynthesis.cancel();
+        }
+        document.querySelectorAll('.sr-reading').forEach(el => {
+            el.classList.remove('sr-reading');
+        });
+    }
+});
+
+// Initialize on load
+enableScreenReader();
+  </script>
+</body>
+</html>

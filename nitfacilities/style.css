@@ -1,0 +1,217 @@
+body{
+    background-color: #013A33;
+    font-family: helvetica;
+}
+        .inner-heading{
+          background: url(photos/inner-heading.jpg);  
+          padding: 30px 0;
+          background-size: 100%;
+          background-repeat: no-repeat;
+        }
+        .container{
+            color: white;
+        }
+        .about-section{
+            margin-top: 30px;
+        }
+        a:hover{
+            background-color: white;
+            color: black;
+        }
+          .last{
+    background-color: #002A28;
+     color: rgb(20, 243, 120);
+   }
+   .nav-link{
+    color: white;
+   }
+  .nav-link:hover{
+    background-color: white;
+    color: black;
+  }
+  .imgicon{
+    margin: 0;
+  }
+  .col-md-5 .container{
+    padding-left: 0;
+    font-weight: lighter;
+  } 
+  img:hover{
+    background-color: grey;
+  }   
+
+
+
+.navHead {
+  background-color: #002a28;
+  z-index: 99;
+  position: relative;
+
+
+}
+
+.nav-link {
+  padding: 10px;
+
+}
+
+
+
+#navBar {
+  background-color: rgba(0, 0, 0, 0.258);
+  /* Transparent initially */
+  height: 120px;
+  transition: background-color 0.3s ease;
+  /* Smooth color change */
+}
+
+#navBar.sticky {
+  background-color: #7c9494;
+  /* Solid color on scroll */
+  height: 120px;
+}
+
+.navBtn {
+  background-color: white;
+}
+
+
+
+.navDrop:hover {
+  color: rgb(0, 0, 0);
+}
+
+.navSecond {
+  display: flex;
+  flex-direction: row;
+
+
+}
+
+.navSecond1 {
+
+  padding-right: 150px;
+
+}
+
+.navSecond li {
+  padding: 5px;
+}
+
+.navPadding li {
+  padding: 5px;
+}
+
+
+
+.secL {
+  background-color: rgba(0, 0, 0, 0.258);
+}
+
+
+.secL .lastNav {
+  position: sticky !important;
+  z-index: 1020;
+}
+
+.topD {
+  top: 0;
+  z-index: 1500;
+}
+
+.sec3 {
+  background-color: #002A28;
+}
+
+.sec3Nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.sec3Nav li a {
+  color: rgb(255, 255, 255);
+}
+
+.dropdown-menu li a {
+  color: black;
+}
+
+
+
+
+
+.imgicon {
+  margin: 0;
+}
+
+.col-md-5 .container {
+  padding-left: 0;
+  font-weight: lighter;
+}
+
+.nav-link {
+  color: rgb(255, 255, 255);
+}
+
+.nav-link:hover {
+  background-color: #ff0000;
+  color: black;
+}
+
+.dropdown-item:hover {
+  background-color: #ff0000;
+}
+
+.nav-link:hover a {
+  color: black;
+}
+
+
+.sideNav {
+  color: black;
+}
+
+
+
+svg:hover {
+  fill: black;
+}
+
+.secL {
+  box-shadow: 0 6px 10px -2px rgba(0, 0, 0, 0.8);
+}
+
+.dropdown-menu {
+  z-index: 1030 !important;
+}
+
+.secL .lastNav {
+  position: sticky !important;
+  z-index: 10;
+  /* Optional: Lower if needed */
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.last {
+  background-color: #002A28;
+  color: rgb(255, 0, 0);
+  padding: 10px;
+}
+
+
+.head{
+  position: absolute;
+  width: 100%;
+}
+  .searchTab{
+    display: flex;
+    gap: 10px;
+  }
+
+  
+

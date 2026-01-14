@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <section class="head">
+      <div id="top-section">
+        <div class="container-fluid navHead">
+          <header
+            class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-between py-3"
+          >
+            <div class="col-md-3 mb-2 mb-md-0">
+              <ul
+                class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0"
+              >
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Facebook">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-facebook"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Instagram">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-instagram"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="LinkedIn">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-linkedin"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Twitter">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-twitter-x"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#" aria-label="YouTube">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-youtube"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a
+                    class="nav-link dropdown-toggle navDrop"
+                    href="#"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    English
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">English</a></li>
+                    <li><a class="dropdown-item" href="#">Hindi</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <ul
+              class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0 contactInfo"
+            >
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="tel:1234523"
+                  aria-label="Call us: 1234523"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="white"
+                    class="bi bi-telephone-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" aria-label="fax us:NIT Manipur">
+                  <img src="../photo/fax.png" alt="" height="26px" />
+                </a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="mailto:admin@nitmanipur.ac.in"
+                  aria-label="Email: admin@nitmanipur.ac.in"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="White"
+                    class="bi bi-envelope-at-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2 2A2 2 0 0 0 .05 3.555L8 8.414l7.95-4.859A2 2 0 0 0 14 2zm-2 9.8V4.698l5.803 3.546zm6.761-2.97-6.57 4.026A2 2 0 0 0 2 14h6.256A4.5 4.5 0 0 1 8 12.5a4.49 4.49 0 0 1 1.606-3.446l-.367-.225L8 9.586zM16 9.671V4.697l-5.803 3.546.338.208A4.5 4.5 0 0 1 12.5 8c1.414 0 2.675.652 3.5 1.671"
+                    />
+                    <path
+                      d="M15.834 12.244c0 1.168-.577 2.025-1.587 2.025-.503 0-1.002-.228-1.12-.648h-.043c-.118.416-.543.643-1.015.643-.77 0-1.259-.542-1.259-1.434v-.529c0-.844.481-1.4 1.26-1.4.585 0 .87.333.953.63h.03v-.568h.905v2.19c0 .272.18.42.411.42.315 0 .639-.415.639-1.39v-.118c0-1.277-.95-2.326-2.484-2.326h-.04c-1.582 0-2.64 1.067-2.64 2.724v.157c0 1.867 1.237 2.654 2.57 2.654h.045c.507 0 .935-.07 1.18-.18v.731c-.219.1-.643.175-1.237.175h-.044C10.438 16 9 14.82 9 12.646v-.214C9 10.36 10.421 9 12.485 9h.035c2.12 0 3.314 1.43 3.314 3.034zm-4.04.21v.227c0 .586.227.8.581.8.31 0 .564-.17.564-.743v-.367c0-.516-.275-.708-.572-.708-.346 0-.573.245-.573.791"
+                    />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+
+            <div class="col-md-3 text-end">
+              <ul
+                class="nav col-12 col-md-auto mb-2 mb-md-0 justify-content-center accessibility-controls"
+              >
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="screen-reader-btn"
+                    role="button"
+                    tabindex="0"
+                  >
+                    Screen Reader
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-decrease"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A-
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-reset"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-increase"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A+
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="invert-btn"
+                    role="button"
+                    tabindex="0"
+                    title="Invert Colors"
+                  >
+                    ⬤
+                  </div>
+                </li>
+               
+              </ul>
+            </div>
+          </header>
+        </div>
+      </div>
+
+      <div id="sticky-nav">
+        <div class="sec2">
+          <nav class="navbar navHead2" id="navBar">
+            <div class="container-fluid">
+              <a class="navbar-brand navDrop" href="#" style="color: white">
+                <img
+                  src="../photo/New Nit Logo (1).png"
+                  alt="nit manipur"
+                  class="NITlogo"
+                  height="150px"
+                />
+              </a>
+              <div class="searchTab">
+                <nav class="navbar searchTab2">
+                  <div class="container-fluid">
+                    <form class="d-flex" role="search">
+                      <input
+                        class="form-control me-2"
+                        type="search"
+                        placeholder="Search"
+                        aria-label="Search"
+                      />
+                      <button class="btn btn-outline-success" type="submit">
+                        Search
+                      </button>
+                    </form>
+                  </div>
+                </nav>
+                <button
+                  class="navbar-toggler navBtn"
+                  type="button"
+                  data-bs-toggle="offcanvas"
+                  data-bs-target="#offcanvasNavbar"
+                  aria-controls="offcanvasNavbar"
+                  aria-label="Toggle navigation"
+                >
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div
+                  class="offcanvas offcanvas-end accnts"
+                  tabindex="-1"
+                  id="offcanvasNavbar"
+                  aria-labelledby="offcanvasNavbarLabel"
+                  style="background-color: #002a28"
+                >
+                  <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                      Accounts
+                    </h5>
+                    <button
+                      type="button"
+                      class="btn-close btn-close-white"
+                      data-bs-dismiss="offcanvas"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                      <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#"
+                          >Webmail</a
+                        >
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">e-office</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">MIS</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">Faculty/Staff login</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+
+         <div class="secL">
+      <nav class="navbar navbar-expand-lg navbar-dark lastNav " aria-label="Tenth navbar example">
+        <div class="container-fluid">
+          <button class="navbar-toggler collapsed navBtn2" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarsExample08" aria-controls="navbarsExample08" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="container-fluid collapse  navbar-collapse justify-content-md-center" id="navbarsExample08">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="../" role="button" aria-expanded="false">
+                  Home
+                </a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  People
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../faculty.html">Faculty</a></li>
+                  <li><a class="dropdown-item" href="../staff.html">Staff</a></li>
+                  <li><a class="dropdown-item" href="../lab-in.html">Laboratory-in-charge</a></li>
+                  <li><a class="dropdown-item" href="../students.html">Students</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Academics
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href=".../course.html">Course Structure</a></li>
+                  <li><a class="dropdown-item" href="../syllabus.html">Syllabus</a></li>
+                  <li><a class="dropdown-item" href="../timetable.html">Time-Table</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                 Department committee
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../dppc.html">DPPC</a></li>
+                  <li><a class="dropdown-item" href="../dupc.html">DUPC</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                 Research
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../sponproject.html">Sponsored Project</a></li>
+                  <li><a class="dropdown-item" href="../consultan.html">Consultancies</a></li>
+                  <li><a class="dropdown-item" href="../publication.html">Publications</a></li>
+                </ul>
+              </li>
+
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+      </div>
+      
+      <!-- SPACER: This prevents content jumping -->
+      <div id="sticky-nav-spacer"></div>
+    </section> 
+    <br><br>
+
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="photo col-sm-10 col-lg-4"> 
+                    <img src="" alt="Prof. Albino">
+                </div>
+                
+                <div class="text col-sm-10 col-lg-6">
+                    <p>
+                    Prof. B. Albino Kumar <br>
+                    Professor , Civil Engg. <br>
+                    Email: albino@nitmanipur.ac.in
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </section>  <br><br>
+      <section class="mainBD5 container-fluid">
+    
+    <hr style="color: white;">
+
+    <div>
+          
+            <div class="nav nav-tabs admission" id="nav-tab" role="tablist">
+              <button class="nav-link active " id="nav-home-tab" data-bs-toggle="tab" data-bs-target="#nav-home" type="button" role="tab" aria-controls="nav-home" aria-selected="true">Home</button>
+              <button class="nav-link" id="nav-profile-tab" data-bs-toggle="tab" data-bs-target="#nav-profile" type="button" role="tab" aria-controls="nav-profile" aria-selected="false">Publications</button>
+              <button class="nav-link" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#nav-contact" type="button" role="tab" aria-controls="nav-contact" aria-selected="false">Academics</button>
+              <button class="nav-link" id="nav-disabled-tab" data-bs-toggle="tab" data-bs-target="#nav-disabled" type="button" role="tab" aria-controls="nav-disabled" aria-selected="false">Projects</button>
+              <button class="nav-link" id="nav-other-tab" data-bs-toggle="tab" data-bs-target="#nav-other" type="button" role="tab" aria-controls="nav-other" aria-selected="false">Other Activities</button>
+            </div>
+    
+          <div class="tab-content admContent" id="nav-tabContent">
+            <div class="tab-pane fade show active" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab" tabindex="0"><p>
+
+Dr.P. Albino Kumar <br>
+
+Professor <br>
+
+Department of Civil Engineering <br><br>
+           Research Interest:  <br>
+
+<ul>
+    <li>Removal of recalcitrant compounds from waste water</li>
+    <li>Removal of heavy metals from wastewater</li>
+    <li>Drinking Water treatment</li>
+    <li>Solid Waste Management</li>
+    <li>Optimization on design of Sewage treatment plant</li>
+    <li>Optimization on design of Effluent treatment plant</li>
+    <li>Biological Process for secondary treatment Units</li>
+</ul> <br>
+Administrative Responsibility: <br>
+
+<ol>
+<li> Dean (Planning &amp; Development): 19th September 2020-till date</li>
+<li>Chairman, Institute Construction Committee,&nbsp;19th September 2020-till date</li>
+<li>Senate Nominee to BOG, SInce June 2021</li>
+<li>Cordinator, Regional Cordinating Institute of Manipur State, Unnat Bharat Abhiyaan, since May 2019.</li>
+</ol> <br>
+Administrative Experience: <br>
+
+<ol>
+<li> Dean (Academic &amp; Affairs) : April 2019 - April 2021 (2 Years)</li>
+<li>Prof-in-charge, Training &amp; Placement: Speteber 2018 till 19 Septmber 2020 (2 Years)</li>
+<li>Chairman National Acdemic Depository&nbsp;<span>: April 2019 - April 2021 (2 Years)</span></li>
+<li>Chairman, NBA, Accreditation&nbsp;<span>: April 2019 - April 2021 (2 Years)</span></li>
+<li>Cahirman, Environmental Management Plan, Teqip III</span></li>
+<li><span ><span >Head of Civil      Engineering Department: 09/05/2014 to Jun</span>e 11 2018</span></li>
+<li><span >Associate Dean      (Academics): May 2014 - May 2016</span></li>
+<li><span >Associate Dean      (Students Welfare): January 2017 - till September 2018.</span></li>
+<li><span >Admission Incharge      for B.Tech/JoSAA/CSAB: June-Dec. 2014 till June 2021 session (6 Years)</span></li>
+<li><span >Admission Incharge      for M.Tech/JoSAA/CSAB: June-Dec. 2015-&nbsp;June 2021 session (6 Years)</span></li>
+<li><span >Coordinator Unnat      Bharat Abhiyan: 16/10/2015 to Till Date</span></li>
+<li><span >Swachh Bharat      Abhiyan: 12/10/2015 to till September 2018</span></li>
+<li><span >Coordinator Ek      Bharat Shreshtha Bharat: 11/10/2017 to till September 2018</span></li>
+</ol> <br>
+Academic Experience: <br>
+
+<ol>
+    <li><span>November 2022- till present: Professor, Civil Engineering Department, National Institute of Technology Manipur</span></li>
+<li><span>September 2018- till November 2022: Associate Professor, Civil Engineering Department, National Institute of Technology Manipur</span></li>
+<li><span><span>April 2014- till September 2018: Assistant Professor, Civil Engineering Department, National Institute of Technology Manipur</span><br /></span></li>
+<li><span>July 2010 till April 2014: Assistant Professor, Civil &amp; Environmental Engineering Department, Delhi Technological University, Delhi (Erstwhile Delhi College of Engineering).</span></li>
+<li><span>September 2009-July 2010: Assistant Professor, Civil Engineering Department, Galgotias College of Engineering &amp; Technology, Greater Noida, Uttar Pradesh.</span></li>
+</ol>
+              </p>
+            </div>
+            <div class="tab-pane fade" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab" tabindex="0">
+              <p>
+Paper Published <br><br>
+<i>International Journals </i> <br>
+<ol>
+    <li>Lairenlakpam Helena, Sudhakar      Ningthoujam, and&nbsp;<strong>Potsangbam Albino Kumar</strong>, "Sustainable      water purification: evaluating Phumdi biomass adsorbent performance      through machine learning-based feature analysis." Clean Technologies      and Environmental Policy 27, pages 123&ndash;137 (2025).</li>
+<li>Lairenlakpam Helena, Sudhakar      Ningthoujam, and&nbsp;<strong>Potsangbam Albino Kumar</strong>, "Optimizing      Water Purification: Adsorbent Performance of Phumdi Biomass Activated      Carbon for Fe(II) Removal Using Artificial Neural Network." Water,      Air, and Soil Pollution &nbsp;236(5),      page 288 (2025).</li>
+<li>Vivek Laishram and&nbsp;<strong>Potsangbam      Albino Kumar</strong>, "Biosorption of COD for remediation of pre-treated      stabilised landfill leachate using ZnCl2-activated waste-based      biosorbent." Advances in Materials and Processing Technologies 11(1),      pages 1&ndash;19, (2025).</li>
+<li>Reenarani Wairokpam, Sudhakar      Ningthoujam, and&nbsp;<strong>Potsangbam Albino Kumar</strong>, "Artificial      Neural Network (ANN) Based Prediction and Modeling of Fe(II) Adsorption      from Contaminated Groundwater Using Deccan Hemp stem-Derived Activated      Carbon." International Journal of Environmental Research &nbsp;18(2), pages 1&ndash;15 (2024).</li>
+<li>Optimisation and interpretation of      machine and deep learning models for improved water quality management in      Lake Loktak,&nbsp;Swapan Talukdar, Somnath Bera, Mohd Waseem Naikoo, G V      Ramana,&nbsp;Santanu Mallik, &nbsp;<strong>Potsangbam Albino Kumar</strong>,      &nbsp;ATIQUR RAHMAN,&nbsp;Journal of Environmental Management (02), 2024.</li>
+<li>Removal of Phenol from Biomedical      Waste via an Adsorption Process, Arun Prasun , &nbsp;Anshuman Singh , <strong>Potsangbam      Albino Kumar</strong>, Aftab Alam and Amit Kumar, Eng. Proc. 2023, 37, 30 (      2023).&nbsp;</li>
+<li>Vivek Laishram and&nbsp;<strong>Potshangbam      Albino Kumar,</strong>&nbsp;"Treatment of landfill leachate by H3PO4      impregmented Parkia Speciosa (Petai) pods activated carbon:      characterization, kinetics, thermodynamics and isotherms studies."      Carbon Letters"33,&nbsp;pages245&ndash;260 (2023)&nbsp;.</li>
+<li>Soibam Sangeeta and <strong>Potsangbam      Albino Kumar,</strong>&nbsp;&ldquo;&nbsp;Synthesized Agricultural Waste Based      Adsorbent Colocasia esculenta For The Removal Toxic Chromium (VI):      Experimental And Analysis", International Journal of Machanical      Engineering, Vol. 6 (3), pp. 2236 - 2240, December 2021.</li>
+<li>Soibam Sangeeta and <strong>Potsangbam      Albino Kumar</strong>&nbsp;<strong>,</strong>&nbsp;&ldquo;&nbsp;Assessment of Surface      Properties of&nbsp;<em>Benincasa Hispidia&nbsp;</em>and&nbsp;<em>Cucurbita&nbsp;</em>peels      for Chromium Uptake" (2021), Natural Volatile and Essential Oils, Vol      8 (5), pp. 8009 - 8018.</li>
+<li>Soibam Sangeeta and <strong>Potsangbam      Albino Kumar,</strong>&nbsp;&ldquo; Equilibrium and Thermodynamic Studies of Chromium      ions removal using Lagenaria siceraria as a novel bio &ndash;      adsorbent",&nbsp;International Journal of Science, Engineering and      Management (IJSEM) Vol 6, Issue 10, October 2021.</li>
+<li>Soibam Sangeeta and <strong>Potsangbam      Albino Kumar,</strong>&nbsp;&ldquo;&nbsp;Kinetics and equilibrium studies of Chromium      bioadsorption on activated carbon derived from Cucurbita      peels",&nbsp;International Journal of Engineering Research in      Mechanical and Civil Engineering (IJERMCE) Vol 6, Issue 10, October 2021.</li>
+<li>Vivek Laishram and <strong>Potsangbam      Albino Kumar</strong>, &ldquo; Leachate Treatment by Parkia Speciosa ( petai pods)      derived activated Carbon" (2021),&nbsp;Natural Volatile and Essential      Oils, Vol 8 (5), pp. 8009 - 8018.</li>
+<li>Vivek Laishram and <strong>Potsangbam      Albino Kumar</strong>, &ldquo;&nbsp;Study on Landfill Leachate Treatment by Corncob      Derived Activated Carbon: A Kinetic and Isotherm      Study",&nbsp;International Journal of Engineering Research in      Mechanical and Civil Engineering (IJERMCE) Vol 6, Issue 9, September 2021</li>
+<li>Reenarani Wairokpam, <strong>Potsangbam      Albino Kumar</strong> and Anuj Kumar Purwar, " Identification of      adsorption mechanism for Iron uptake by activated carbon derived from      Alocasia Indica, Natutal Volatile and Essential Oils (2021) , Vol. 8 (5),      pp. 5140 - 5148.</li>
+<li>Soibam Sangeeta and <strong>Potsangbam      Albino Kumar,</strong>&nbsp;&ldquo;Efficacy of bio-carbon mediated chromium      absorption from contaminated Groundwater: A Kinetic Approach&rdquo; J. Ind.      Chem. Soc., Vol. 97, No. 10b, October 2020, pp. 1-7.</li>
+<li>Vivek Laishram and <strong>Potsangbam      Albino Kumar</strong>, &ldquo;Reduction of COD and turbidity in leachates through      coagulation-adsorption, J. Ind. Chem. Soc., Vol. 97, No. 10b, October      2020, pp. 1-10.</li>
+<li>Shashi Tiwari, and <strong>Potsangbam      Albino Kumar</strong>, &ldquo;Methylene Blue adsorption from acqueous solution using      polyaniline polymer&rdquo; J. Ind. Chem. Soc., Vol. 97, No. 10b, October 2020,      pp. 1-9.</li>
+<li>Sarungbam Pipileima, <strong>P. Albino      Kumar</strong>, &ldquo;Comparative Studies between Conventional and Polymer based      Adsorption for Defluoridization for Drinking Water&rdquo;, Journal of Energy      Research and Environmental Technology(JERET), Vol. 3, Issue 1,2016, pp.      34-37.</li>
+<li>Sarungbam Pipileima, <strong>P. Albino      Kumar</strong>, Kinetics Study of Fluoride Uptake by Functionalized Polymer      Polyaniline Synthesized on Jute Fibre&rdquo;, Journal of Basic and Applied      Engineering Research p-ISSN: 2350-0077; e-ISSN: 2350-0255; Volume 3, Issue      12; October- December, 2016, pp. 1136-1139</li>
+<li>Sarungbam Pipileima, <strong>P. Albino      Kumar</strong>, "&nbsp;Kinetics, Isotherm And Thermodynamics Studies Of      Fluoride Uptake By Polyaniline With Doped Chloride", International      Journal of Mechanical Engineering, Vol. 6 No. 3 December, 2021, pp.      2295-2300.&nbsp;</li>
+<li>Sarungbam Pipileima, <strong>P. Albino      Kumar</strong>, " Fluoride Adsorption By Chlorine Doped Polyaniline In      Continuous Column Mode Operation", Natural Volatiles &amp; Essential      Oils, Vol. 8 (6), pp. 3812 - 3819.</li>
+<li><a href="https://www.researchgate.net/profile/Sonia-Longjam">Sonia Longjam</a>&nbsp;and&nbsp;<a href="https://www.researchgate.net/profile/Potsangbam-Albino-Kumar">Potsangbam Albino Kumar</a>,      2016, Impact of Global Warming on Reinforced Concrete and High Rise      Building Structures: A Review, Int. J. Appl. Eng. Res. 8(5).</li>
+<li><a href="https://www.researchgate.net/researcher/2081862927_Tarundeep_Gill">Tarundeep      Gill</a>&nbsp;&middot; S K Singh &middot;&nbsp;<a href="https://www.researchgate.net/researcher/2081855928_P_Albino_Kumar">P      Albino Kumar</a>&nbsp;(2015),&nbsp;<a href="https://www.researchgate.net/publication/282328094_Treatment_of_Heavy_Metals_Contaminated_industrial_waste_water_by_functionalized_polymers">Treatment      of Heavy Metals Contaminated industrial waste water by functionalized      polymers</a>, Sep 2015 &middot; International Journal of Advanced Research.</li>
+<li>Bhumika Kaushik, Ajay Singh,      Vaishali, P. Albino Kumar (2013). &ldquo; Evaluation of Environmental      sustainable rating for DTU Campus- A Case study&rdquo;. International Journal of      Environmental Research and Development, Vol 3(5), 1-3.</li>
+<li>Shefali Narang, Ashish Kumar      Choudhary, Munish Chhabra, P. Albino Kumar, (2013). &ldquo;Soil Stabilization      for roads using low cost materials- A Review.&rdquo; International Journal of      Civil Engineering and Applications, Vol 3(7), 64-66.</li>
+<li>Shashi Tiwari,&nbsp;<strong>P. Albino      Kumar</strong>&nbsp;(2013). &ldquo;Comparative Studies between physical and chemical      based adsorbent for carbon dioxide uptake- A literature review&rdquo;,      International Journal of Applied Engineering Research, Vol. 8 No. 5, 2013.</li>
+<li>Neha Narwal, Vishakha Kaushik,&nbsp;<strong>P.      Albino Kumar</strong>, &ldquo;Identification of factors affecting biogas production      from STPs of Delhi&rdquo;, International Journal of Applied Engineering      Research, Vol. 8 No. 9, 2013.</li>
+<li>Ashna Sharma, Komal, Prateek      Mishra,&nbsp;<strong>P. Albino Kumar&nbsp;</strong>(2012). &ldquo;Study on Assessment of      biomedical and hazardous waste and its management - Current Practise      in&nbsp;Delhi,&nbsp;International Journal of Environmental Engineering and      Management, 3 (1) 1- 4.&nbsp;</li>
+<li>Purbi Jain, Sanchit      Gupta,&nbsp;Shreya Utkarsh<strong>,&nbsp;P. Albino Kumar</strong>&nbsp;(2012).      &ldquo;Study on functional groups in biomaterials for removal of heavy metal      from industrial effluent&rdquo;, International Journal of Environmental      Engineering and Management, 3 (1) 5- 8.&nbsp;</li>
+<li><strong>Potsangbam Albino Kumar</strong>,      Saswati Chakraborty, Manabendra Ray (2009). Adsorption behaviour of      trivalent chromium on amine based polymer aniline formaldehyde condensate,      Chemical Engineering Journal, 149 (2009) 343-347.&nbsp;</li>
+<li><strong>Potsangbam Albino Kumar</strong>&nbsp;and      Saswati Chakraborty (2009), Fixed bed column study for hexavalent chromium      removal and recovery by short chain polyaniline synthesized on jute fiber,      Journal of Hazardous Materials 162 (2009) 1086-1098.</li>
+<li><strong>Potsangbam Albino Kumar</strong>,      Saswati Chakraborty and Manabendra Ray, Removal and recovery of chromium      from wastewater using short chain polyaniline synthesized on jute fiber,      Chemical Engineering Journal, 141 (1-3), 130-140 (2008).</li>
+<li>Rik Rani Koner,&nbsp;<strong>Potsangbam      Albino Kumar</strong>, Saswati Chakraborty, Manabendra Ray,(2008) Synthesis of      Morphologically Different, Metal Absorbing Aniline-Formaldehyde Polymers      Including Micron-Sized Sphere Using Simple Alcohols as Morphology      Modifier, Journal of Applied Polymer Science, (2008) 1158, John Wiley      &amp; Sons, Inc.</li>
+<li><strong>P.A. Kumar</strong>, M. Ray, S.      Chakraborty, Hexavalent chromium removal from wastewater using aniline      formaldehyde condensate coated silica gel, Journal of Hazardous Material,      143 (2007) 24-32, Elsevier Publication.</li>
+<li>G.P. Kumar,&nbsp;<strong>P.A. Kumar</strong>,      S. Chakraborty, M. Ray (2007). Uptake and desorption of copper ion using      functionalized polymer coated silica gel in aqueous environment.      Separation and Purification Technology 57: 47-56, Elsevier Publication.</li>
+<li><strong>Potsangbam Albino Kumar</strong>,      Saswati Chakraborty, Manabendra Ray, Potentials of waste biomaterials to      remove, reduce and recover hexavalent chromium from aqueous      solution,&nbsp;International Journal of Chemical Sciences, 5(4), 2007,      1678-1690</li>
+</ol> <br>
+<i>International/ National Conference</i><br>
+<ol>
+    <li >Sudhakar Ningthoujam, Supriya Thoudam, <strong>Potsangbam Albino Kumar</strong>,"Predicting of BOD and COD removal using ANN in Suspended and Attached growth." International Conference on Advanced Technology for Industrial Pollution Control (ATTPC-2024), Civil Engineering Department, IEST,Shibpur,&nbsp; Theme: Case Studies on industrial pollution control and Role of EIA and EMP in industrial pollution control, December 17-19, 2024.</li>
+<li >Nena Thokchom, Sarungbam Pipileima, <strong>Potsangbam Albino Kumar</strong>," Fluoride Adsorption by Chloride-Doped-Polyaniline: A Comparative Study Using Levenberg-Marquardt and Bayesian Regularization ANN Training Algorithms." International Conference on Advanced Technology for Industrial Pollution Control (ATTPC-2024),&nbsp; Civil Engineering Department, IEST,Shibpur, Theme : Water quality monitoring and treatment in industrial area. December 17-19, 2024.</li>
+<li >Vivek Laishran, Khoiban Gantarani Devi, <strong>Potsangbam Albino Kumar,</strong> "Sulfuric Acid-Impregnated Petai Pod Activated Carbon for Landfill Leachate Treatment: ANN Prediction Modelling". International Conference on Advanced Technology for Industrial Pollution Control (ATTPC-2024),&nbsp; Civil Engineering Department, IEST,Shibpur, Theme: Case Studies on industrial pollution control and Role of EIA and EMP in industrial pollution control. December 17-19, 2024.</li>
+<li >Lairenlakpam Helena, Suraj Chingkhamayum and <strong>Potsangbam Albino Kumar</strong>, "Removal of COD in leachates through coagulation and adsorption using magnetic iron oxide-activated nano adsorbent." SATEM, December 20 - 22 ,2023, IIEST, Shibpur.</span></li>
+<li >Sudhakar Ningthoujam, PotsangbamAlbino Kumar</strong>,"Assessment of water quality and evaluation of water quality index of Loktak Lake" SATEM, December 20 - 22 ,2023, IIEST, Shibpur.</span></li>
+<li >Potshangbam Janshi Devi, Akanksha Srivastava, Potsangbam Albino Kumar</strong>, "Leachate treatment using low-cost adsorbents: A comparative study" SATEM, December 20 - 22 ,2023, IIEST, Shibpur.</span></li>
+<li >Malvika Thangjam, Potsangbam Albino Kumar</strong>, Ankit Dubey Prakashvir, "Assessment of HRT&rsquo;s impact on COD reduction of leachate through lab-scale UASB" SATEM, December 20 - 22 ,2023, IIEST, Shibpur.</span></li>
+<li ><span >Sarungbam Pipileima, Potsangbam Albino Kumar and Anuj Kumar Purwar, "Adsorption of Fluoride onto PANI-Cl jute fiber-desinging hogher flow rate and initial concentration column reactor from batch reactor." ATIPC, 21st - 3rd December, 2022, IIEST Shipur.</span></li>
+<li ><span >Lairenlakpam Helena and Potsangbam&nbsp; Albino Kumar, "Adsorption of methylene blue onto activated carbon developed from phumdi biomass." ATIPC, 21st - 23rd Dec,2022, IIEST, Shipur.</span></li>
+<li ><span >Reenarani Wairokpam and Potsangbam Albino Kumar, "Assessment and treatment of Iron from Industrial wastewater using activated carbon derived from Parkia Speciosa pod."ATIPC, 21st - 23rd Dec, 2022,&nbsp;</span></li>
+<li ><span >Reenarani Wairokpam and Potsangbam Albino Kumar, "Non-linear regression analysis of kinetics and Isotherm models for Fe(II) ion adsorption using modified banana stem." 2nd International Conference on Industrial and Manufactering Systems (Chandigarh), 11th - 3th November 2021,CIMS.</span></li>
+<li ><span >Reenarani Wairokpam and Potsangbam Albino Kumar, &ldquo;Assessment and Removal of Iron from Groundwater by Alocasia indica&rdquo; International Conference on Water, Energy and Environmental Sustainability, 13<sup>th</sup> &ndash; 15<sup>th</sup> January 2020, NIT Durgapur.&nbsp;</span></li>
+<li ><span >Pipileima and Potsangbam Albino Kumar, &ldquo;Defluoridization of Fluoride in Continuous Column Mode Operation by Polyaniline&rdquo;, International Conference on Water, Energy and Bio-Diversity for Sustainable Development of BIMSTEC Countries, 12<sup>th</sup> &ndash; 14<sup>th</sup> December 2019, NIT Agartala.</span></li>
+<li ><span >Yannam Harshita and Potsangbam Albino Kumar, &nbsp;&ldquo;Treatment of Landfill Leachate by Hybrid Anaerobic Reactor&rdquo; International Conference on Green Energy for Environmental Sustainability, 13<sup>th</sup> &amp; 14<sup>th</sup> March 2020, NIT Calicut.</span></li>
+<li ><span >Akanksha Srivastava and Potsangbam Albino Kumar, &ldquo;Comparative Study on Leachate Treatment by Low Cost Adsorbents&rdquo;, International Conference on Chemical, Bio and Environmental Engineereing, 13<sup>th</sup>-14<sup>th</sup> February, 2020, NIT Jalandhar.</span></li>
+<li ><span >Ankit Dubey and Potsangbam Albino Kumar, &nbsp;&ldquo;Study on Sludge Blanket Development in UASB for Leachate Treatment&rdquo;, International Conference on Chemical, Bio and Environmental Engineereing, 13<sup>th</sup>-14<sup>th</sup> February, 2020, NIT Jalandhar.</span></li>
+<li ><span >Dhruv Mehta;&nbsp;Dhruv Sehgal;&nbsp;Dhruv Katoria;&nbsp;<strong>Potsangbam Albino Kumar</strong>, Biosorption of Methylene Blue from an aqueous solution using French green beans and Lotus Stem, International Conference on Technologies for Sustainable Development (ICTSD), 4-6 Feb. 2015<br /></span></li>
+<li ><span >Charu Sharma, Sarbari Dutt, T. Vijay Kumar,&nbsp;<strong>P.Albino Kumar</strong>, &ldquo;Comparative study of Common Effluent Treatment Plants at Delhi- A Case Study&rdquo;, 27th&nbsp;Indian Engineering Congress, Vigyan Bhawan, New Delhi on 13<sup>th</sup>&nbsp;-16<sup>th</sup>, Dec. 2012&nbsp;</span></li>
+<li ><span >Siddarth Kairon<strong>. P. Albino Kumar</strong>, &ldquo;Electricity production from precipitation- An approach towards self sustainability&rdquo;,&nbsp;27th Indian Engineering Congress on "Engineering for Sustainable Development for Inclusive Growth: Vision 2025" at Vigyan Bhavan,&nbsp;New Delhi,- December 13<sup>th</sup>&nbsp;-16<sup>th</sup>,&nbsp; 2012.</span></li>
+<li ><span >Archana Kushwaha, Seema Meena Ramhari<strong>,&nbsp;P. Albino Kumar</strong>, &ldquo;Study on diffusion of ions through kinetic modelling&rdquo;, 11th&nbsp;Biennial conference of&nbsp;ISIAM, hosted by the Gautam Buddha University, Greater Noida, 15<sup>th</sup> -16<sup>th</sup>.Dec, 2012.</span></li>
+<li ><span >Nisha Lamba, Anuj S. Saxena,&nbsp;<strong>P. Albino Kumar</strong>, &ldquo;Optimization of three linear Lagmuir&rsquo;s isotherm model for application in wastewater treatment&rdquo;, 11th&nbsp;Biennial conference of&nbsp;ISIAM, hosted by the Gautam Buddha University, Greater Noida, 15<sup>th</sup> -16<sup>th</sup>.Dec, 2012.</span></li>
+<li ><span >Siddarth Kairon, Anuj S. Saxena,&nbsp;<strong>P. Albino Kumar</strong>, &ldquo;Analysis on &lsquo;Bed Depth Service Time&rsquo; model equation for designing prototype model&rdquo;, 11<sup>th</sup>&nbsp;Biennial conference of&nbsp;ISIAM, hosted by the Gautam Buddha University, Greater Noida, 15<sup>th</sup> -16<sup>th</sup>.Dec, 2012.</span></li>
+<li ><span >Neha Narwal, Anuj S. Saxena,&nbsp;<strong>P. Albino Kumar</strong>, &ldquo;Prediction of maximum monolayer coverage of ions on adsorbent through linear and non linear isotherm models&rdquo;,&nbsp;&nbsp;11<sup>th</sup>&nbsp;Biennial conference of&nbsp;ISIAM, hosted by the Gautam Buddha University, Greater Noida, 15<sup>th</sup> -16<sup>th</sup>.Dec, 2012.</span></li>
+<li ><span >Vipul Jain, Archana Kushwaha,&nbsp;<strong>Potsangbam Albino Kumar</strong>, &ldquo;Pilot Plant Down Hanging Sponge (DHS) Biotower - An emerging design for removing COD and Coliforms from wastewater&rdquo;, TRACE 2012 - National Conference On Trends &amp; Recent Advances In Civil Engineering, at AMITY Noida, 27th September 2012.</span></li>
+<li ><span >P. Jain, S. Gupta,&nbsp;S. Utkarsh,&nbsp;<strong>P. A. Kumar&nbsp;</strong>(2012). &ldquo;Study on functional groups in biomaterials for removal of heavy metal from industrial effluent&rdquo;, National Conference on &ldquo;Emerging Trends in Engineering, Technologies &amp; Sciences for Sustainable Development&rdquo; (ETETSSD &ndash; 2012)&nbsp;held on 05th&nbsp;and&nbsp;06th&nbsp;June 2012&nbsp;at&nbsp;Jawaharlal&nbsp;Nehru&nbsp;University,&nbsp;New Delhi.</span></li>
+<li ><span >Ashna Sharma, Komal, Prateek Mishra,&nbsp;<strong>P. Albino Kumar&nbsp;</strong>(2012). &ldquo;Study on Assessment of biomedical and hazardous waste and its management - Current Practise in&nbsp;Delhi,&nbsp;National Conference on &ldquo;Emerging Trends in Engineering, Technologies &amp; Sciences for Sustainable Development&rdquo; (ETETSSD &ndash; 2012)&nbsp;&nbsp;held on 05th&nbsp;and&nbsp;06th&nbsp;June 2012&nbsp;at&nbsp;Jawaharlal&nbsp;Nehru&nbsp;University,New Delhi.</span></li>
+<li ><span >Nandita Ahuja, Ishita Kumar,&nbsp;<strong>Potsangbam Albino Kumar</strong>, &ldquo;Assessment of Solid Waste Management and its Associated Occupational Hazards- A Case Study of Delhi, National Conference on Environment and Biodiversity of India, on 30<sup>th</sup>- 31<sup>st</sup> Dec, 2011 at Jamia Milia University, New Delhi.</span></li>
+<li ><span >Ishita Kumar, Nandita Ahuja,&nbsp;<strong>Potsangbam Albino Kumar</strong>, Study on Contamination of Groundwater in Delhi with Fluoride due to Industrialization and its Removal by Waste Materials, National Conference on Environment and Biodiversity of India, on 30th- 31st Dec, 2011 at Jamia Milia University, New Delhi.</span></li>
+<li ><span >Mohd. Tariq, Abhishek,&nbsp;<strong>Potsangbam Albino Kumar</strong>, Performance evaluation of 1 MLD Pilot plant Biotower for removal of coliforms &ndash;A case study, ICER, International Congress of Environmental Research, at Sardar Vallabhbhai National Institute of Technology, December 15-17, 2011.</span></li>
+<li ><span >Sameer Arora, Ritika Singh and&nbsp;<strong>Potsangbam Albino Kumar</strong>, Assessment of solid waste management in Delhi, ICER, International Congress of Environmental Research, at Sardar Vallabhbhai National Institute of Technology, December 15<sup>th</sup>-17<sup> th</sup>, 2011.</span></li>
+<li ><span >Shivani Pandey, Abhik Tayal, Karishma Singh,&nbsp;<strong>P. Albino Kumar</strong>, Zero waste water discharge - a sustainable solution for combating water crises, National seminar on sustainable and innovative solutions for water woes, 28th march, 2011 at Delhi Technological University.</span></li>
+<li ><span >Ritika Singh, Sameer Arora,&nbsp;<strong>Potsangbam Albino Kumar</strong>, Study on management of hazardous waste in India, National Conference on Multidisciplinary Approach in Frontier Areas of Environmental Science and Engineering (MAFAESE &ndash; 2011), at Hisar, Haryana, 4th - 5th March, 2011.</span></li>
+<li ><span >Deepti Kapil, Pankaj Saxena,&nbsp;<strong>Potsangbam&nbsp;Albino Kumar</strong>, Recovery of chromium salt for reuse from industrial wastewater, National Conference on Multidisciplinary Approach in Frontier Areas of Environmental Science and Engineering (MAFAESE &ndash; 2011), at Hisar, Haryana, 4th - 5th March, 2011.</span></li>
+<li ><span >Devendra Singh Chawda, Vijay Sukeriya,&nbsp;<strong>Potsangbam Albino Kumar</strong>, E-waste - environmental pollution and its management,&nbsp;National Conference on Multidisciplinary Approach in Frontier Areas of Environmental Science and Engineering (MAFAESE &ndash; 2011), at Hisar, Haryana, 4th - 5th March, 2011.</span></li>
+<li ><span >Abhishek Singh,&nbsp;Diksha Gupta,&nbsp;<strong>Potsangbam Albino Kumar</strong>, Assessment of Solid Waste in Delhi, National Conference on Multidisciplinary Approach in Frontier Areas of Environmental Science and Engineering (MAFAESE &ndash; 2011), at Hisar, Haryana, 4th - 5th March, 2011.</span></li>
+<li ><span >Ishita Kumar and&nbsp;<strong>Potsangbam Albino Kumar</strong>, &ldquo;Climate change due to anthropogenic activities&rdquo;, National Conference on &lsquo;Call of Time: United Natures&rsquo;, 29th &ndash; 30th January 2011 at Vigyan Bhavan, New Delhi</span></li>
+<li ><span >Ishita Kumar, Nandita Ahuja,&nbsp;<strong>Potsangbam Albino Kumar</strong>, &ldquo;Comparative Study between Emerging and Conventional Technique for Sewage Treatment&rdquo;, National Conference on Innovations in Engineering,&nbsp;Delhi, Technological University, 1st &ndash; 2nd November 2010.&nbsp;</span></li>
+<li ><span >Neha Aggarwal, Anchal Jain,&nbsp;<strong>Potsangbam Albino Kumar</strong>, &ldquo;Evaluation of Compliance Rate for Solid Waste Management in&nbsp;India&rdquo;,&nbsp;International Conference on Concurrent Techno and Enviro Search, 4th - 5th December 2010&nbsp;Bhopal. M.P. (India).</span></li>
+<li ><span >Sameer Arora,&nbsp;<strong>Potsangbam Albino Kumar</strong>, &ldquo;Performance Evaluation of Land Filling and Composting Processes for Solid Waste Management at&nbsp;Delhi&rdquo;,&nbsp;International Conference on Concurrent Techno And Enviro Search, 4th - 5th December 2010&nbsp;Bhopal. M.P. (India).</span></li>
+<li ><span >Nandita Ahuja, Ishita Kumar,&nbsp;<strong>Potsangbam Albino Kumar</strong>, &ldquo;Onsite Identification Of Operational Problems Responsible For Decreasing The Efficiency Of Sewage Treatment Plant Based On Activated Sludge Process - A Case Study&rdquo;, International Conference on Emerging Technologies for Sustainable Environment,&nbsp;29th- 30th October 2010, Aligarh Muslim University, Aligarh.</span></li>
+<li ><span ><strong>Potsangbam Albino Kumar</strong>, Saswati Chakraborty, Manabendra Ray, &ldquo;Assessment Of Resinous And Non Resinous Amine Based Polymers Towards Removal And Recovery Of Toxic Hexavalent Chromium Ions From Wastewater&rdquo;, International Conference on Emerging Technologies for Sustainable Environment,&nbsp;29th- 30th October 2010,&nbsp;Aligarh&nbsp;Muslim&nbsp;University,&nbsp;Aligarh.</span></li>
+<li ><span ><strong>Potsangbam Albino Kumar</strong>, Saswati Chakraborty, Manabendra Ray, &ldquo;Comparison between amine base polymer aniline formaldehyde condensate and polyaniline on removal of toxic hexavalent chromium&rdquo;, ENVIROENERGY 2009: International Conference on Energy and Environment, Taj Chandigarh, Chandigarh INDIA, March 19 - 21, 2009.</span></li>
+<li ><span ><strong>Potsangbam Albino Kumar</strong>, G. Pramod Kumar, Saswati Chakraborty, Manabendra Ray, &ldquo;Removal of heavy metals by aniline formaldehyde condensate: Mechanisms and competitions between metal ions&rdquo;, International Congress of Environmental Research, 18th &ndash; 20th December, 2008, BITS &ndash; Pilani, Goa Campus, Goa, India.</span></li>
+<li ><span >Jonali Saikia<strong>, P. Albino Kumar</strong>, Saswati Chakraborty and Manabendra Ray, Poster presentation on &ldquo;Comparison Of Lead Ions Removal By Aniline Formaldehyde Condensate Coated On Silica Gel, Sand And Egg Shell&rdquo;, National Conference on Frontiers in Chemical Engineering, NCFCE-2007, Indian Institute of Technology Guwahati, Chemical Engineering Department, 12th - 14th December, 2007.</span></li>
+<li ><span ><strong>Potsangbam Albino Kumar</strong>, S. Chakraborty, M. Ray, &ldquo;Potentials Of Waste Biomaterials To Remove, Reduce And Recover Hexavalent Chromium From Aqueous Solution&rdquo;, National Conference on Frontiers in Chemical Engineering, NCFCE-2007, Indian Institute of Technology Guwahati, Chemical Engineering Department, 12th - 14th December, 2007.</span></li>
+<li ><span ><strong>Potsangbam Albino Kumar</strong>, S. Chakraborty, M. Ray, &ldquo;Adsorption of cationic and anionic metal ions: Versatility of functionalized polymer&rdquo;, Indian Association for Environmental Management, November&nbsp;30th &ndash; 2nd December 2007, Ankleshwar, Gujarat.</span></li>
+<li ><span ><strong>Potsangbam Albino Kumar</strong>, S. Chakraborty, M. Ray, &ldquo;Effect of solution pH and kinetics on removal of trivalent chromium by aniline formaldehyde condensate coated silica gel&rdquo; 2nd International symposium on environment August&nbsp;2-3, 2007, Athens, Greece.</span></li>
+</ol>
+<p ><span >&nbsp;</span></p>
+<p ><strong><span ><span >&nbsp;</span><span ><em>Publication as a Chapter in Books</em></span></span></strong></p>
+<p class="MsoNormal">&nbsp;</p>
+<ol style="margin-top: 0cm;" type="1">
+<li >Lairenlakpam Helena, Suraj      Chingkhamayum, and <strong>Potsangbam Albino Kumar</strong>, &ldquo;Removal of COD in      Leachates Through Coagulation and Adsorption Using Magnetic Iron      Oxide-Activated Adsorbent. &ldquo;Sustainable Advanced Technologies for      Environmental Management, Springer Proceedings in Earth and Environmental      Sciences (2024), pages 377-389</li>
+<li >Sudhakar Ningthoujam and <strong>Potsangbam      Albino Kumar</strong>, "Assessment of Water Quality and Evaluation of      Water Quality Index of Loktak Lake." Sustainable Advanced      Technologies for Environmental Management, Springer Proceedings in Earth      and Environmental Sciences (2024), pages 97-108</li>
+<li >Malvika Thangjam, <strong>Potsangbam      Albino Kumar</strong>, and Ankit Dubey Prakashvir," Assessment of HRT&rsquo;s      Impact on COD Reduction of Leachate Through Lab-Scale UASB Reactor.      &ldquo;Sustainable Advanced Technologies for Environmental Management, Springer      Proceedings in Earth and Environmental Sciences (2024), pp Sustainable      Advanced Technologies for Environmental Management, Springer Proceedings      in Earth and Environmental Sciences (2024), pages 365-374 </li>
+<li >Potshangbam Janshi Devi, Akanksha      Srivastava, and <strong>Potsangbam Albino Kumar</strong>, &ldquo;Leachate Treatment Using      Low-Cost Adsorbents: A Comparative Study.&rdquo; Sustainable Advanced      Technologies for Environmental Management, Springer Proceedings in Earth      and Environmental Sciences (2024), pages 349-363.</li>
+<li >Reenarani Wairokpam and <strong>Potsangbam      Albino Kumar</strong>, "Assessment and Treatment of Iron from Industrial      Wastewater Using Parkia Speciosa Pod as Activated Carbon."      Sustainable Advanced Technologies for Industrial Pollution Control,      Springer Proceedings in Earth and Environmental Sciences (2023), pages      117&ndash;130.</li>
+<li >Lairenlakpam Helena and <strong>Potsangbam      Albino Kumar</strong>, "Activated Carbon Developed from Phumdi Biomass and      Deccan Hemp for the Adsorption of Methylene Blue." Sustainable      Advanced Technologies for Industrial Pollution Control, Springer      Proceedings in Earth and Environmental Sciences (2023), pages 131&ndash;140.</li>
+<li >Sarungbam Pipileima, <strong>Potsangbam      Albino Kumar</strong>, and Anuj Kumar Purwar, "Adsorption of Fluoride onto      PANI-Cl Jute Fibre: Designing a Higher-Flow-Rate and      Higher-Initial-Concentration Column Reactor from a Batch Reactor."      Sustainable Advanced Technologies for Industrial Pollution Control, Springer      Proceedings in Earth and Environmental Sciences (2023), pages 27&ndash;37.</li>
+<li >Dahasahastra, A., Helena, L., <strong>Kumar,      P.A.</strong> (2023). Effective Adsorption of Arsenic from Synthetic Water      Sample Using Activated Sunflower Seed Shells. In: Swain, B.P. (eds) Recent      Advances in Materials. ICSTE 2023. Springer Proceedings in Materials, vol      25. August 2023, Springer,.</li>
+<li >International Symposium on Hydraulic      Structures Roorkee, India 24-27 October 2022, ISBN 978-1-958416-07-5,      Numerical and Experimental Study on Energy Dissipation in Hydraulic Jump:      A Comparison between Horizontal and Sloping Rough Channel Bed, Koroungamba      Laishram, Thiyam Tamphasana Devi1, Ngangbam Romeji Singh &amp; <strong>Potsangbam      Albino Kumar</strong>.</li>
+<li ><strong>Potsangbam Albino Kumar</strong>,      Saswati Chakraborty, Manabendra Ray, &ldquo;Effect of Solution pH and Kinetics      on Removal of Trivalent Chromium by Aniline Formaldehyde Condensate Coated      Silica Gel&rdquo;, A contributed chapter in Environmental Awareness and      Management, Edited by Michael&nbsp;Theophanides&nbsp;&amp;&nbsp;Theophile&nbsp;Theophanides,      Published by ATINER in 2008, ISBN: 978-960-6672-39-2.</li>
+</ol>
+
+ 
+              
+              </p>
+            </div>
+            <div class="tab-pane fade" id="nav-contact" role="tabpanel" aria-labelledby="nav-contact-tab" tabindex="0">
+              <p>
+                <i>Academic Information</i>
+                <p><span >&nbsp;</span><span ><strong><span style="font-size: medium;">Academic Experience</p><ol>
+<li><span >Ph.D. Environmental Engineering (IIT Guwahati)</span></li>
+<li><span >M.Tech Environmental Engineering (Aligarh Muslim University)</span></li>
+<li><span >B.E. Civil Engineering (Madras University)</span></li>
+</ol>
+<p>&nbsp;</p>
+
+<p><span >&nbsp;</span><span ><strong><span style="font-size: medium;">Academic Experience</p>
+
+<ol>
+<li >Professor from November 2022 till date at National Institute of Technology Manipur in Civil Engineering Department.</li>
+<li > Associate Professor from September 2018 to November 2022 at National Institute of Technology Manipur in Civil Engineering Department.</li>
+<li > Assistant Professor from 16th April 2014 to September 2018 at National Institute of Technology Manipur in Civil Engineering Department.</li>
+<li ><span >Assistant Professor from 30th July 2010 to 16th April 2014 at Delhi Technological University Delhi (formerly Delhi College of Engineerng) in Civil &amp; Environmental Engineering Department.</span></li>
+<li ><span >Assistant Professor from 10th&nbsp;September 2009 to 30th July 2010 at&nbsp;Galgotias Colleg of Engineering &amp; Technology&nbsp;at Greater Noida, NCR Delhii in Civil Engineering Department.</span></li>
+</ol> </p>
+</div>
+            <div class="tab-pane fade" id="nav-disabled" role="tabpanel" aria-labelledby="nav-disabled-tab" tabindex="0">
+              <p><span ><strong>Research Project Sanctioned:</strong></span></p>
+<p><span ><strong >1. Title</strong><span >:&nbsp;</span><strong><span >Construction of Low Cost Water Treatment Plan based on roughing &amp; biosand filters for Lamsang Villages under Imphal West District, Manipur.<br /><span ><span ><strong>Amount</strong></span><span >: Seventeen Lakhs</span></span><br /><span ><strong >Funding Agency</strong><span >: North East Centre for technology Application and Reach (NECTAR), DST , Ministry of Science and Technology, Government of India.</span></span><br /><span ><strong >Sanction order No.&nbsp;</strong><span >&nbsp;dated&nbsp;&nbsp; 20.04.2021</span></span></p>
+<p><span ><strong >2. Title</strong><span >: <span ><strong>Development of amine based polymer adsorbent for defluoridization of drinking water</strong></span></span></span><br /><span ><strong >Funding Agency</strong><span >: Department of Science and Technology, Ministry of Science and Technology, Government of India</span></span><br /><span ><strong >Sanction order No. </strong><span >DST/WTI/2K12/08 (G) dated&nbsp;&nbsp; 08.10.2012</span></span><br /><span ><strong >Duration of Research</strong><span >: 3 Years (Three Years)</span></span></p>
+<p><span ><span >3.&nbsp;</span></span><strong >Title</strong><span>:&nbsp;<span ><strong>Development of Phumdi (Loktak Biomass ) based activated carbon and nano composite water filter for local pond.&nbsp;</strong></span></span></p>
+<p><span ><strong >Funding Agency</strong><span >: Department of Science and Technology, Ministry of Science and Technology, Government of India, Manipur</span></span><br /><span ><strong >Sanction order No.&nbsp;23/04/2022 (R&amp;D-Biotech)/DST</strong><span >&nbsp;dated&nbsp;&nbsp; 06.03.2025</span></span><br /><span ><strong >Duration of Research</strong><span >: 1 Year (One Year)</span></span></p>
+<p ><span ><strong><span >PhD Student Guided:&nbsp;</p>
+<ol>
+<li><span ><strong ><span ><span >Sarungbam Pipileima&nbsp;</span></span></strong><strong ><span ><span >(06/03/2023)</span></span></strong><strong ><span >&nbsp;:&nbsp;</span><span ><span >&nbsp;</span><span >Defluoridization of drinking water by adsorbent chloride doped Polyaniline synthesis on the surface of Jute Fibre.</span></li>
+<li><strong><span ><span >Vivek Laishram (</span></span></strong><strong><span >17/02/2023</span></strong><strong><span ><span >)&nbsp;</span>:&nbsp;</span><span >Synthesis of activated carbon derived from low-cost agricultural residues &ndash; Parkia Speciosa (Petai) pods and Corncob for treatment of leachate from landfill site of Lamdeng Solid Waste Management Plant, Manipur.</span></strong></li>
+<li><strong><span ><span >Soibam Sangeeta</span>&nbsp;(29/08/2022) : Synthesis of Agricultural by products based Activated Carbon for Chromium Adsorption from streams of Phangrei Village, Ukhrul, Manipur.&nbsp;</span></strong></li>
+</ol>
+<p ><span ><strong ><span >PhD Student Guiding:</p>
+<ol>
+<li><strong ><span >&nbsp;</span></strong><span >Reenarani Wairokpam (2018 Jan - Till date): Study on Iron contamination and treatment of groundwater.</span></strong></li>
+<li><span >&nbsp;</span></strong><span >Lairenlakpam Helena (2021 August - Till date) : Synthesis of nano particle size adsorbent for treatment of heavy metals contaminated waterbodies</span></strong></li>
+<li><span >&nbsp;</span></strong><span >Korounganba Laishram : Treatment of wastewater through hydraulic jump</span></strong></li>
+<li><span >&nbsp;</span></strong><strong><span >Sudhakar Ningthoujam (2022 August - Till date) : Prediction and Monitoring of water quality of Loktak Lake using ANN</span></strong></li>
+<li><strong><span >Boynaoton Konthoujam (2023 August- Till date):</span></strong></li>
+<li ><span ><strong>Khoibam Ganitarani Devi (2024 January - Till date): Removal of Pesticides</strong></span></li>
+<li ><span ><strong>Kevin Kshtrimayum (2024 September- Till date): Microplastics</strong></span></li>
+</ol>
+<p><strong >M.Tech/MSc Student Guiding&nbsp;(2024-2025)</strong><span ><strong >&nbsp;</strong><strong >&nbsp;</strong></span></p>
+<ol>
+<li><span ><strong><span >Nilanjit: Loktak Lake water quality ssessment through ML</li>
+</ol>
+<p ><span ><strong><strong >&nbsp;</strong></strong></span><strong >M.Tech Student Guided</strong>&nbsp;</p>
+<ol>
+<li>
+<p class="MsoNormal" ><span ><strong>Nena Thokchom: &nbsp;Assessment of adsorptive efficiency of indigenous bamboo based activated carbon: Experimental and ANN Modelling <span>(2023-2025).</p>
+</li>
+<li>
+<p class="MsoNormal" ><span ><strong>Joykumar Khaba Chongtham: Synthesis of activated carbon derived from <em>Dendrocalamus flagellifer</em> (Longwa) and removal of methylene blue in a continuous fixed bed mode&nbsp;</strong></span><strong ><span>(2023-2025).</span></strong></p>
+</li>
+<li>
+<p class="MsoNormal" ><span ><strong>Nongthombam Pradeep Singh: Comparative study between traditional models and ANN model for the evaluation of column reactors for the adsorption of Congo Red by A.C derived from <em>Bambusa nutans</em>&nbsp;<strong><span>(2023-2025)</span></strong>.</strong></span></p>
+</li>
+<li><span ><span ><strong><span >Potshangbam Janshi Devi: Study</span> on the efficacy of Bambusa tulda as activated carbon for uptaking congo red dye from aqueous solution. <span>(2024)</span></li>
+<li><span ><span ><strong>Malvika Thangjam:&nbsp;<em>Remediation of Methylene Blue from Industrial Effluents using Activated Carbon derived from Dendrocalamus flagellifer (Longwa)&nbsp;</em></strong></span></span><strong ><span>(2024)</span></strong></li>
+<li><span ><strong><strong >Ningthoujam Joyaluxmi Devi : Biodiversity restoration of Loktak lake (</strong></strong><strong ><span ><strong>2023)</strong></strong></li>
+<li><span ><strong><strong >Thangjam Rezia Devi : Recycle of sewage through coagulation for reducing organic pollutants&nbsp;<strong><strong >(</strong></strong><strong ><span ><strong>2023)</strong></strong></span></strong>&nbsp;</strong></strong></span></li>
+<li><span ><strong ><span >Victor Thokchom<strong>(2021 - 2023)</strong></strong>:&nbsp;</span></strong><strong ><span >TREATMENT OF WATER BY BIOSAND FILTRATION TECHNIQUE- A CASE STUDY OF WATER RESERVOIR FROM IMPHAL RIVER</li>
+<li><span ><strong><span >Shivananda Takhellambam&nbsp;<strong ><span ><strong>(2021 - 2023)</strong></strong></span></strong>:&nbsp;</span></strong><strong><span >&nbsp; TREATMENT OF POND WATER BY COAGULATION FLOCCULATION USING ALUM</li>
+<li><span ><strong ><span >N. Kumarjit Singh&nbsp;<strong ><span ><strong>(2021 - 2023)</strong></strong></span></strong>:&nbsp;</span></strong><strong ><span >IMPACT OF PRE-CHLORINATION AND POST-CHLORINATION ON WATER FROM NAMBOL RIVER</li>
+<li><span ><strong><span >Khongbantabam Jayalita Devi&nbsp;<strong ><span ><strong>(2020 - 2023)</strong></strong></span></strong>:&nbsp;<span >COMPARATIVE STUDIES OF KITCHEN WASTE MANAGEMENT WITH VERMICOMPOSTING</span></span><strong >&nbsp;</strong></strong></span></li>
+<li><span ><strong><strong >Sweety Yumnam&nbsp;<strong ><span ><strong>(2021 - 2023)</strong></strong></span></strong>: Study on impact of soil erosion on water quality at Thongjaorok river: A case Study</strong></strong></span></li>
+<li><span >Chingkhamayum Suraj (2020 - 2022):Study of banana plant extract as a Coagulant for treating leachate wastewater</strong></span></li>
+<li><span ><span >Anamika Rajak&nbsp;<strong>(2020 - 2022)</strong>: COmparision o</span>f different solid waste managment methods globally</strong></span></li>
+<li><span >Aheiba Singam&nbsp;<strong>(2020 - 2022)</strong>: Qualitative determination of Energy  from Loktak Lake biomass-A Case Study </strong></span></li>
+<li><span >Paonam Shylvia&nbsp;<strong>(2020 - 2022)</strong>: Composting of Phumdi- optimization of parameters&nbsp;</strong></span></li>
+<li><span >Jodharaj Achom&nbsp;<strong>(2020 - 2022)</strong>:&nbsp;Synthesis of adsorbent to remove heavy metals from Phumdi-a biomass in Loktak Lake</strong></span></li>
+<li><span >Mutum Perin Singh&nbsp;<strong>(2020 - 2022)</strong>:&nbsp;Assessment of hospital waste generation and its management system in Imphal</strong></span></li>
+<li><span ><span ><strong>Sudhakar Ningthoujam</strong></span> <strong>(2020 - 2022): Monitoring and Preditcion of the water quality parameters of Loktak lake using High resoultion remote sensing data and ANN.</strong></strong></span></li>
+<li><span ><strong >Chingakham Arunjit Singh, (2019-2021): </strong><span >Impact of river pollution on loktak lake.</li>
+<li><span ><strong >Mandingbam Elizabeth Devi, (2019-2021):</strong><span >&nbsp;Estimation of peak flood discharge: A case study of Manipur.</li>
+<li><span ><strong >Takhellambam Lenthoi, (2019-2021):&nbsp;</strong><span >Assessment of water parameters and evaluation of water quality of Loktak.</li>
+<li><span ><strong ><span >Bijoyrani Longjam, (2019-2021)</span></strong><span  >(NERIST):&nbsp;Analysis and characterization of municipal solid waste at Lamdeng, Imphal</li>
+<li><span ><strong >Akanksha Srivastava</strong>,&nbsp; (<strong >2018-2020):&nbsp;</strong>Physico-chemical treatment of stabilized leachate using low cost adsorbents - Akanksha Srivastava&nbsp;</strong></span></li>
+<li><span ><strong >Ankit Prakashvir Dubey</strong>, (<strong >2018-2020):&nbsp;</strong>Treatment of lamdeng landfill leachate by using upflow anaerobic sludge blanket reactor&nbsp;</strong></span></li>
+<li><span ><strong >Yannam Harshita</strong>, (<strong >2018-2020):&nbsp;</strong>Treatment of landfill leachate by hybrid anaerobic - aerobic reactor</strong></span></li>
+<li><span ><strong >Arun Prasun</strong>, (<strong >2018-2020):&nbsp;</strong>Removal of phenol from biomedical waste by adsorption procces&nbsp;</strong></span></li>
+<li><span ><strong >N. Rita Devi,</strong>&nbsp;(<strong >2018-2020):</strong><strong >&nbsp;</strong><strong >&nbsp;</strong><strong >&nbsp;</strong>Methylene blue dye removal from waste water by adsorption using pakia speciosa (stink Bean): an alternative adsorbent of activated carbon to treat dye polluted water</strong></span></li>
+<li><span ><strong >Rahul Dev Sharma (2017-2020):&nbsp;</strong>Economic analysis of the existing waste disposal site at Lamdeng by adopting multiple disposal sites in Imphal city, Manipur&nbsp;</strong></span></li>
+<li><span ><strong >Victoria Pangabam</strong>, (<strong >2017-2020):</strong>&nbsp;Assessment and performance evaluation of water treatment plant at imphal east district, Manipur</strong></span></li>
+<li><span >Ingudam Bigyananda, 2016-2019): Study on Nambol river water pollution-A&nbsp; case Study.</li>
+<li><span >Longjam Anjali Devi, (2015-2019: Design, Construction and Assessment of community based biosand filter-A&nbsp; case Study.&nbsp;</li>
+<li><span >Rajkumar Vedanta, 2017-2019:</strong></span><span ><span > Design of</span> an Optimised indigenous water filter for Iril River.</span></strong></li>
+<li>Soumita Naskar, 2017-2019: Assessment biomedical Waste water from periphery of NIT Manipur and its treatment.</span></strong></li>
+<li>Suklesh Satyam Setty, 2017-2019: Assessment and prediction of air pollutants using AERMOD model in Hyderabad and Imphal.</span></strong></li>
+<li>Aniket V Dahasahastra, 2017-2019: Manipur ground water arsenic assessment and its effective adsorption using activated sunflower seeds.&nbsp;</span></strong></li>
+<li>Sandhyarani Kongjengbam, 2015-2019: Water Quality Assessment and prediction of parameters through modelling for Kongba river.</span></strong></li>
+<li>Tribhuwant Singh Bhist, 2016-2018: Qualitative determination of Energy from Municipal Solid waste of Imphal-A Case Study.&nbsp;</span></strong></li>
+<li>Shubham Sharma, 2016-2018: Evaluation and [prediction of Air Pollutants by AERMOD model (for RK Puram New Delhi and Imphal Manipur).&nbsp;</span></strong></li>
+<li>Anamika Debbarma, 2016-2018: Design and performance evaluation of laboratory scale low cost water treatment plant for Nambol River.&nbsp;</span></strong></li>
+<li>Supriya Thoudam, 2015-2018: Study on Biological laboratory reactors for treatment of sewage -A&nbsp; case study a langol</span></strong></li>
+<li>Sorokhaibam Saroja Devi, 2015-2017:&nbsp;Assessment of Community Reservoir and Its Treatment Through Biosand Filter</span></span></strong></li>
+<li>Loktongbam Deepika Devi, 2015-2017: Assessment of water quality parameters of Nambul River and its design</li>
+<li>Shashi Tiwari, 2013-2014: Batch mode adsorption of Methylene blue dye by polyanline polymer from industrial waste water.</li>
+<li>Arpita Anand, 2013- 2014: Removal of Dyes from industrial waste water through Continuous column operation.</li>
+<li>Shashank Shekhar Singh, 2013- 2014: Assessment of Yamuna river water quality in Delhi.</li>
+<li>Abhishek Kumar Singh, 2012-2012, Assessment of nitrate contamination in groundwater of Delhi using mathematical modelling.</li>
+<li>Sarbari Dutta, 2012-2013, Design of Grey water recycling plant for DTU Campus</li>
+</ol>
+<p >B.Tech Student Guided&nbsp;</span><span >&nbsp;</span></p>
+<p><!--[if !supportLists]-->1.<span >&nbsp; &nbsp; &nbsp;</span></p>
+<ol style="margin-top: 0cm;" type="1">
+<li >Wungreithei Muinao, Yumnam Manoranjan Singh, Mark Theimi Konghar (2025), Optimization of Water Filter Efficiency Using Artificial Neural Networks: A Low-Cost Design Perspective</li>
+<li ><strong><span ><span >Bintoo Rajkumar, Jashobanta Heisnam (2024),&nbsp;Study on the feasibility of bamboo-activated carbon for preparation of water filters</span></span></strong></li>
+<li ><strong><span >Tongsin Changhman,      Joicy Lamneiching Haokip,</span></strong><strong><span >Amazon Jangjalal      Haokip,&nbsp;2023,&nbsp;</span></strong><strong><span >Phytoremediation of      Methylene Blue contaminated sewage at industrial area of Imphal using      Duckweed and Water Hyacinth-A case study</span></span></li>
+<li ><strong><span >Wahengbam      Naothoi,&nbsp;&nbsp;Yameirar Varam &amp;&nbsp;</span></strong><strong><span >Paomounsang Khongsai      (2022):&nbsp;</span></strong><strong><span >Pollution Assessment      and Evaluation of Self-Purification Capacity of Nambul River</span></span></li>
+<li ><strong><span >Kshetrimayum      Girija Devi,&nbsp;Moirangthem Thajamanbi Devi &amp;&nbsp;P. Senalata Devi      (2021):&nbsp;Evaluation of Solid Waste &amp; Design of management plant at      Kakching, Manipur</span></span></li>
+<li ><strong><span >Aniket Kumar, Akshay      Kumar Meena, (2020) : Design of water treatment plant &amp; sewage      Treatment plant for NIT Manipur Campus</span></span></li>
+<li ><strong><span >Suniratnam Chongtham,      LD Lepou Alfeo, Mohd. Tauseef, (2018)</span>:&nbsp;<strong>Low cost treatment for iron contaminated ground water in      Manipur.</strong></span><span ></span></li>
+<li ><strong><span >Sumenri Thongam,      Somorjit Yumnam, Kishen Dwivedi, Ningombam Biswajit Singh, (2017)</span>:&nbsp;<strong>Structural Design and Assessment of low cost water      treatment plant for rural communities</strong></span><span ></span></li>
+<li ><strong><span >Bharat Pant, Ayush      Soni, Meena Seema Ramhari, Neha Narwal, Sushant Rao, (2014)</span>:&nbsp;<strong>Ground water assessment of Delhi and reactor design and      evaluation of its treatment.</strong></span><span ></span></li>
+<li ><strong><span >Nikhil Sood, Purvi      Jain, Sanchit Gupta, Shreya Utkarash, (2013):</span></strong><strong><span >&nbsp;Carbon dioxide capture by chemical adsorption using Glycine      promoted potassium carbonate</span></span></li>
+<li ><strong><span >Pushpender Singh,      Pradeep Kumar, Rajkumar, (2013)</span>:&nbsp;<strong>Design of      UASB reactor and comparative studies against aerobic based STP of Shastri      Park, Delhi</strong></span><span ></span></li>
+<li ><strong><span >Aprami, Vikrant Yadav,      (2012):</span></strong><strong><span >&nbsp;A Study to      control scaling in multiple evaporator and cooling towers</span></span></li>
+<li ><strong><span >Ishita Kumar, Nandita      Ahuja, (2012)</span>:<strong>&nbsp;Design of      water treatment and grey water recycling plant for DTU Campus: A holistic      Approach towards achieving self sustainability of water</strong></span><span ></span></li>
+</ol>
+<p > </span></p>
+<p >&nbsp;</p>
+<ol> </ol>
+<div >
+<p ><span >Aniket Kumar, Akshay Kumar Meena, 2020 : Design of water treatment plant &amp; sewage Treatment plant for NIT Manipur Campus</span></p>
+            </div>
+           
+          </div>
+           
+        
+    </div>
+
+   
+
+  </section>
+  <br><br>
+    <footer>
+       <span><h3>Department of Civil Engineering, National Institute of Technology, Manipur</h3></span> 
+  <h6>Copyright 2026 &copy; <a href="#">NIT MANIPUR</a></h6>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>btech</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="studentstyle.css">
+</head>
+<body>
+         <section class="head">
+      <div id="top-section">
+        <div class="container-fluid navHead">
+          <header
+            class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-between py-3"
+          >
+            <div class="col-md-3 mb-2 mb-md-0">
+              <ul
+                class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0"
+              >
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Facebook">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-facebook"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Instagram">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-instagram"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="LinkedIn">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-linkedin"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Twitter">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-twitter-x"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#" aria-label="YouTube">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-youtube"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a
+                    class="nav-link dropdown-toggle navDrop"
+                    href="#"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    English
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">English</a></li>
+                    <li><a class="dropdown-item" href="#">Hindi</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <ul
+              class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0 contactInfo"
+            >
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="tel:1234523"
+                  aria-label="Call us: 1234523"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="white"
+                    class="bi bi-telephone-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" aria-label="fax us:NIT Manipur">
+                  <img src="../photo/fax.png" alt="" height="26px" />
+                </a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="mailto:admin@nitmanipur.ac.in"
+                  aria-label="Email: admin@nitmanipur.ac.in"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="White"
+                    class="bi bi-envelope-at-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2 2A2 2 0 0 0 .05 3.555L8 8.414l7.95-4.859A2 2 0 0 0 14 2zm-2 9.8V4.698l5.803 3.546zm6.761-2.97-6.57 4.026A2 2 0 0 0 2 14h6.256A4.5 4.5 0 0 1 8 12.5a4.49 4.49 0 0 1 1.606-3.446l-.367-.225L8 9.586zM16 9.671V4.697l-5.803 3.546.338.208A4.5 4.5 0 0 1 12.5 8c1.414 0 2.675.652 3.5 1.671"
+                    />
+                    <path
+                      d="M15.834 12.244c0 1.168-.577 2.025-1.587 2.025-.503 0-1.002-.228-1.12-.648h-.043c-.118.416-.543.643-1.015.643-.77 0-1.259-.542-1.259-1.434v-.529c0-.844.481-1.4 1.26-1.4.585 0 .87.333.953.63h.03v-.568h.905v2.19c0 .272.18.42.411.42.315 0 .639-.415.639-1.39v-.118c0-1.277-.95-2.326-2.484-2.326h-.04c-1.582 0-2.64 1.067-2.64 2.724v.157c0 1.867 1.237 2.654 2.57 2.654h.045c.507 0 .935-.07 1.18-.18v.731c-.219.1-.643.175-1.237.175h-.044C10.438 16 9 14.82 9 12.646v-.214C9 10.36 10.421 9 12.485 9h.035c2.12 0 3.314 1.43 3.314 3.034zm-4.04.21v.227c0 .586.227.8.581.8.31 0 .564-.17.564-.743v-.367c0-.516-.275-.708-.572-.708-.346 0-.573.245-.573.791"
+                    />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+
+            <div class="col-md-3 text-end">
+              <ul
+                class="nav col-12 col-md-auto mb-2 mb-md-0 justify-content-center accessibility-controls"
+              >
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="screen-reader-btn"
+                    role="button"
+                    tabindex="0"
+                  >
+                    Screen Reader
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-decrease"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A-
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-reset"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-increase"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A+
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="invert-btn"
+                    role="button"
+                    tabindex="0"
+                    title="Invert Colors"
+                  >
+                    ⬤
+                  </div>
+                </li>
+               
+              </ul>
+            </div>
+          </header>
+        </div>
+      </div>
+
+      <div id="sticky-nav">
+        <div class="sec2">
+          <nav class="navbar navHead2" id="navBar">
+            <div class="container-fluid">
+              <a class="navbar-brand navDrop" href="#" style="color: white">
+                <img
+                  src="../photo/New Nit Logo (1).png"
+                  alt="nit manipur"
+                  class="NITlogo"
+                  height="150px"
+                />
+              </a>
+              <div class="searchTab">
+                <nav class="navbar searchTab2">
+                  <div class="container-fluid">
+                    <form class="d-flex" role="search">
+                      <input
+                        class="form-control me-2"
+                        type="search"
+                        placeholder="Search"
+                        aria-label="Search"
+                      />
+                      <button class="btn btn-outline-success" type="submit">
+                        Search
+                      </button>
+                    </form>
+                  </div>
+                </nav>
+                <button
+                  class="navbar-toggler navBtn"
+                  type="button"
+                  data-bs-toggle="offcanvas"
+                  data-bs-target="#offcanvasNavbar"
+                  aria-controls="offcanvasNavbar"
+                  aria-label="Toggle navigation"
+                >
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div
+                  class="offcanvas offcanvas-end accnts"
+                  tabindex="-1"
+                  id="offcanvasNavbar"
+                  aria-labelledby="offcanvasNavbarLabel"
+                  style="background-color: #002a28"
+                >
+                  <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                      Accounts
+                    </h5>
+                    <button
+                      type="button"
+                      class="btn-close btn-close-white"
+                      data-bs-dismiss="offcanvas"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                      <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#"
+                          >Webmail</a
+                        >
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">e-office</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">MIS</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">Faculty/Staff login</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+
+         <div class="secL">
+      <nav class="navbar navbar-expand-lg navbar-dark lastNav " aria-label="Tenth navbar example">
+        <div class="container-fluid">
+          <button class="navbar-toggler collapsed navBtn2" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarsExample08" aria-controls="navbarsExample08" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="container-fluid collapse  navbar-collapse justify-content-md-center" id="navbarsExample08">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html" role="button" aria-expanded="false">
+                  Home
+                </a>
+              </li>
+             <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  People
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../faculty.html">Faculty</a></li>
+                  <li><a class="dropdown-item" href="../staff.html">Staff</a></li>
+                  <li><a class="dropdown-item" href="../lab-in.html">Laboratory-in-charge</a></li>
+                  <li><a class="dropdown-item" href="students.html">Students</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Academics
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../course.html">Course Structure</a></li>
+                  <li><a class="dropdown-item" href="../syllabus.html">Syllabus</a></li>
+                  <li><a class="dropdown-item" href="../timetable.html">Time-Table</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                 Department committee
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../dppc.html">DPPC</a></li>
+                  <li><a class="dropdown-item" href="../dupc.html">DUPC</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                 Research
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../sponproject.html">Sponsored Project</a></li>
+                  <li><a class="dropdown-item" href="../consultan.html">Consultancies</a></li>
+                  <li><a class="dropdown-item" href="../publication.html">Publications</a></li>
+                </ul>
+              </li>
+
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+      </div>
+      
+      <!-- SPACER: This prevents content jumping -->
+      <div id="sticky-nav-spacer"></div>
+    </section>
+   
+    <br> <br>
+    <h3>BTech Ongoing Student</h3>
+    <div class="table">
+      <div class="container">
+        <div class="row">
+          <div class="t1 col-lg-5"> <table>
+  <thead>
+    <tr>
+      <th>B.TECH.(1st Year)</th>
+      <th>1ST SEMESTER 2025</th>
+    </tr>
+    <tr>
+      <th>Sl.No.</th>
+      <th>STUDENT NAME</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>SINGAMPALLI GEETHASRI</td></tr>
+    <tr><td>2</td><td>TEJAVATH RAJESH</td></tr>
+    <tr><td>3</td><td>ZICOLUS THINGUJAM</td></tr>
+    <tr><td>4</td><td>DHARAVATH KARTHIK</td></tr>
+    <tr><td>5</td><td>KUMMARIKUTLA LOKESH KUMAR</td></tr>
+    <tr><td>6</td><td>SHREELEE LAISHRAM</td></tr>
+    <tr><td>7</td><td>HAOBIJAM MANIMATUM SINGH</td></tr>
+    <tr><td>8</td><td>WORTHINGLA CHITHUNG</td></tr>
+    <tr><td>9</td><td>NIAMPUILU PANMEI</td></tr>
+    <tr><td>10</td><td>MUDHAVATHU MAHESH NAIK</td></tr>
+    <tr><td>11</td><td>ABHISHEK KUMAR</td></tr>
+    <tr><td>12</td><td>MAIBAM NARESHWAR SINGH</td></tr>
+    <tr><td>13</td><td>MASOTMI RAIKHAN</td></tr>
+    <tr><td>14</td><td>PRANAV KUMAR KARN</td></tr>
+    <tr><td>15</td><td>ADITI BISWAS</td></tr>
+    <tr><td>16</td><td>SHALNI KUMARI</td></tr>
+    <tr><td>17</td><td>MALOTHU RAKESH</td></tr>
+    <tr><td>18</td><td>DODDA HARSHAVARDHAN NAIDU</td></tr>
+    <tr><td>19</td><td>NIRBHAY SINGH</td></tr>
+    <tr><td>20</td><td>SANDHAM TINGKU SINGH</td></tr>
+    <tr><td>21</td><td>GHANTA POTHAN SAI VAMSI</td></tr>
+    <tr><td>22</td><td>KORUKONDA VENKAT SACHIN</td></tr>
+    <tr><td>23</td><td>DINESH MALI</td></tr>
+    <tr><td>24</td><td>VIKASH KUMAR</td></tr>
+    <tr><td>25</td><td>ROUNAK KUMAR</td></tr>
+    <tr><td>26</td><td>PUVVALA YASHWANTH RAJ</td></tr>
+    <tr><td>27</td><td>SOSHANGAM ZIMIK</td></tr>
+    <tr><td>28</td><td>GUDIVADA VENKATA SUSHMITHA</td></tr>
+    <tr><td>29</td><td>LEICHOMBAM NAOBOY SINGH</td></tr>
+    <tr><td>30</td><td>ABHISHEK KUMAR</td></tr>
+    <tr><td>31</td><td>MADAVI MAHALAKSHMI</td></tr>
+    <tr><td>32</td><td>CHANGAM WANGSHOL</td></tr>
+    <tr><td>33</td><td>MANKENA SHYAM CHANDRAKANTH</td></tr>
+    <tr><td>34</td><td>BIKANT KUMAR</td></tr>
+    <tr><td>35</td><td>RAJVEER SINGH</td></tr>
+  </tbody>
+</table> </div>
+<div class="t1 col-lg-1"></div>
+<div class="t1 col-lg-5">
+  <table>
+  <thead>
+    <tr>
+      <th>B.TECH.(2nd Year)</th>
+      <th>3RD SEMESTER 2025</th>
+    </tr>
+    <tr>
+      <th>Sl.No.</th>
+      <th>STUDENT NAME</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>TANAYA WAHENGBAM</td></tr>
+    <tr><td>2</td><td>SOIBAM CHITRALEKHA CHANU</td></tr>
+    <tr><td>3</td><td>NELURU RAVI DURGA</td></tr>
+    <tr><td>4</td><td>POUCHUNGUANG PANMEI</td></tr>
+    <tr><td>5</td><td>YENGKHOM VEDARAJ SINGH</td></tr>
+    <tr><td>6</td><td>AVIJEET SINGH KSHETRIMAYUM</td></tr>
+    <tr><td>7</td><td>NINGTHEM LONGJAM</td></tr>
+    <tr><td>8</td><td>POUHIUDILIU TAOTHING PANMEI</td></tr>
+    <tr><td>9</td><td>HIJAM JEKSON MEITEI</td></tr>
+    <tr><td>10</td><td>JARPULA SRIDHAR</td></tr>
+    <tr><td>11</td><td>THARMISHON ZINGKHAI</td></tr>
+    <tr><td>12</td><td>NUNNA PAVAN SAI NIKHIL</td></tr>
+    <tr><td>13</td><td>TENTU SYAMLA RAO</td></tr>
+    <tr><td>14</td><td>DIVYA UMRAO</td></tr>
+    <tr><td>15</td><td>KAMAL KISHOR GARG</td></tr>
+    <tr><td>16</td><td>NAYUDU NIRANJAN PRANEETH</td></tr>
+    <tr><td>17</td><td>YESUPOGU VINNEY PRAISEY</td></tr>
+    <tr><td>18</td><td>TUNISIA YUMNAM</td></tr>
+    <tr><td>19</td><td>JATIN RAJ</td></tr>
+    <tr><td>20</td><td>KODAKALA MEDHARA ESWAR PRASAD</td></tr>
+    <tr><td>21</td><td>MASHIT BRANDON VASHA</td></tr>
+    <tr><td>22</td><td>KONSAM MENEKA CHANU</td></tr>
+    <tr><td>23</td><td>GOPISHETTI HARISH</td></tr>
+    <tr><td>24</td><td>SANTOSH NAMDEV</td></tr>
+    <tr><td>25</td><td>LAISHRAM RAKESHKUMAR SINGH</td></tr>
+    <tr><td>26</td><td>ABINASH SINGH LAIRIKYENGBAM</td></tr>
+    <tr><td>27</td><td> LOUKRAKPAM SURESH SINGH</td></tr>
+  </tbody>
+</table> 
+</div>
+        </div></div> <br>
+        <div class="container">
+<div class="row">
+  <div class="t1 col-lg-5"><table>
+  <thead>
+    <tr>
+      <th>B.TECH.(3rd Year)</th>
+      <th>FIFTH SEMESTER 2025</th>
+    </tr>
+    <tr>
+      <th>Sl.No.</th>
+      <th>STUDENT NAME</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>SAI THRIVEDISHWAR</td></tr>
+    <tr><td>2</td><td>RAHUL KUMAR SINGH</td></tr>
+    <tr><td>3</td><td>KSHETRIMAYUM CHHAJRAVAS SINGH</td></tr>
+    <tr><td>4</td><td>TIASA MUNSHI</td></tr>
+    <tr><td>5</td><td>MUDAVATH DINESH</td></tr>
+    <tr><td>6</td><td>NONGDAMBA NINGOMBAM</td></tr>
+    <tr><td>7</td><td>DILKHUSH RAJ</td></tr>
+    <tr><td>8</td><td>DARAVATH PRAVEEN</td></tr>
+    <tr><td>9</td><td>NENAVATH NARESH</td></tr>
+    <tr><td>10</td><td>RAHUL SREETEJ</td></tr>
+    <tr><td>11</td><td>GANDHAM.DILLESWAR</td></tr>
+    <tr><td>12</td><td>N MANOZ KUMAR REDDY</td></tr>
+    <tr><td>13</td><td>SUSHIL KUMAR</td></tr>
+    <tr><td>14</td><td>SHRUTI</td></tr>
+    <tr><td>15</td><td>LOITONGBAM ROHIT SINGH</td></tr>
+    <tr><td>16</td><td>ANMOL KUMAR</td></tr>
+    <tr><td>17</td><td>SHIVAM KUMAR VERMA</td></tr>
+    <tr><td>18</td><td>KHWAIRAKPAM NIRUPAMA DEVI</td></tr>
+    <tr><td>19</td><td>VANDANA SHARMA</td></tr>
+    <tr><td>20</td><td>AJMEERA ABHISHEK NAYAK</td></tr>
+    <tr><td>21</td><td>GODUGUCHINTHA MEGHANA</td></tr>
+    <tr><td>22</td><td>AVINASH MUTUM</td></tr>
+    <tr><td>23</td><td>GAURAV KUMAR CHAUDHARY</td></tr>
+    <tr><td>24</td><td>MOIRANGTHEM BISHESHWOR SINGH</td></tr>
+    <tr><td>25</td><td>SAIDEEPAK</td></tr>
+    <tr><td>26</td><td>SALAM SHITALJIT SINGH</td></tr>
+    <tr><td>27</td><td>RAHUL DEB</td></tr>
+    <tr><td>28</td><td>GOTTAPU DEVASISH</td></tr>
+    <tr><td>29</td><td>SUNNY MEENA</td></tr>
+    <tr><td>30</td><td>VAIBOYINA PAVAN SAI</td></tr>
+    <tr><td>31</td><td>RIYANA</td></tr>
+    <tr><td>32</td><td>HIMANSHU</td></tr>
+    <tr><td>33</td><td>ROUSHAN KUMAR</td></tr>
+    <tr><td>34</td><td>PRASHANTH VERMA</td></tr>
+    <tr><td>35</td><td>AMIT PHOGAT</td></tr>
+  </tbody>
+</table> </div>
+<div class="t1 col-lg-1"></div>
+<div class="t1 col-lg-5"><table>
+  <thead>
+    <tr>
+      <th>B.TECH.(4th Year)</th>
+      <th>SEVENTH SEMESTER 2025</th>
+    </tr>
+    <tr>
+      <th>Sl.No.</th>
+      <th>STUDENTS NAME</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>MICHAEL NINGOMBAM</td></tr>
+    <tr><td>2</td><td></td></tr>
+    <tr><td>3</td><td>CHESHABAM ANAS</td></tr>
+    <tr><td>4</td><td>PERAPU SHIRISHA</td></tr>
+    <tr><td>5</td><td>JITENDRA KUMAR</td></tr>
+    <tr><td>6</td><td>NGANAOMI RUNGSUNG</td></tr>
+    <tr><td>7</td><td>PATHLAVATH DHANUSH</td></tr>
+    <tr><td>8</td><td></td></tr>
+    <tr><td>9</td><td>SUNKARA DEVI MANIKYA AVINASH</td></tr>
+    <tr><td>10</td><td>IYNAPARTHI SRI KRISHNA CHAITANAYA</td></tr>
+    <tr><td>11</td><td></td></tr>
+    <tr><td>12</td><td>RESHME YADAV</td></tr>
+    <tr><td>13</td><td></td></tr>
+    <tr><td>14</td><td>KONATHALA ASWINI</td></tr>
+    <tr><td>15</td><td>ADITYA SINGH</td></tr>
+    <tr><td>16</td><td>BARKHA YADAV</td></tr>
+    <tr><td>17</td><td>SALAM DHEERAJ SINGH</td></tr>
+    <tr><td>18</td><td>RITESH THINGBAIJAM</td></tr>
+    <tr><td>19</td><td>AJITABH BACHCHAN</td></tr>
+    <tr><td>20</td><td>DEEKSHA SINGH</td></tr>
+    <tr><td>21</td><td>PANKAJKUMAR</td></tr>
+    <tr><td>22</td><td></td></tr>
+    <tr><td>23</td><td>MADDI SUBHA NEELESH</td></tr>
+    <tr><td>24</td><td>BODDEPALLI SRUJAN</td></tr>
+    <tr><td>25</td><td>RISHU RAJ</td></tr>
+    <tr>
+      <td>26</td>
+    </tr>
+    <tr>
+      <td>27</td>
+      <td>RONGALA GHYANA DURGA SIVA PRASANTH</td>
+    </tr>
+    <tr>
+      <td>28</td>
+      <td>RAJANI KANT</td>
+    </tr>
+    <tr>
+      <td>29</td>
+      <td>GANJI HARSHA VARDHAN</td>
+    </tr>
+    <tr>
+      <td>30</td>
+      <td>AHANTHEM BORIS SINGH</td>
+    </tr>
+    <tr>
+      <td>31</td>
+      <td>P. Y THAWARHRING</td>
+    </tr>
+    <tr>
+      <td>32</td>
+      <td>AVINASH KUMAR THAKUR</td>
+    </tr>
+    <tr>
+      <td>33</td>
+      <td>JUTTU MANIKANTA</td>
+    </tr>
+    <tr>
+      <td>34</td>
+      <td>SEELAMREDDY MAMATHA SRI GOWRI</td>
+    </tr>
+    <tr>
+      <td>35</td>
+      <td>AMAN KUMAR</td>
+    </tr>
+    <tr>
+      <td>36</td>
+      <td>KARAN SAINI</td>
+    </tr>
+  </tbody>
+</table> </div>
+</div>
+  </div>
+</div>
+ <footer>
+        <h3>Department of Elect&Comm. Engineering, National Institute of Technology, Manipur</h3>
+  <h6>Copyright 2026 &copy; <a href="#">NIT MANIPUR</a></h6>
+    </footer>
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+crossorigin="anonymous"></script>
+<script src="../index.js">
+</script>
+</body>
+</html>

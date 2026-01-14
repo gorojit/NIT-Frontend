@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publications</title>
+          <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../dept-style.css">
+</head>
+<body>
+  <section class="head">
+      <div id="top-section">
+        <div class="container-fluid navHead">
+          <header
+            class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-between py-3"
+          >
+            <div class="col-md-3 mb-2 mb-md-0">
+              <ul
+                class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0"
+              >
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Facebook">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-facebook"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Instagram">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-instagram"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="LinkedIn">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-linkedin"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Twitter">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-twitter-x"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#" aria-label="YouTube">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-youtube"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a
+                    class="nav-link dropdown-toggle navDrop"
+                    href="#"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    English
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">English</a></li>
+                    <li><a class="dropdown-item" href="#">Hindi</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <ul
+              class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0 contactInfo"
+            >
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="tel:1234523"
+                  aria-label="Call us: 1234523"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="white"
+                    class="bi bi-telephone-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" aria-label="fax us:NIT Manipur">
+                  <img src="../photo/fax.png" alt="" height="26px" />
+                </a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="mailto:admin@nitmanipur.ac.in"
+                  aria-label="Email: admin@nitmanipur.ac.in"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="White"
+                    class="bi bi-envelope-at-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2 2A2 2 0 0 0 .05 3.555L8 8.414l7.95-4.859A2 2 0 0 0 14 2zm-2 9.8V4.698l5.803 3.546zm6.761-2.97-6.57 4.026A2 2 0 0 0 2 14h6.256A4.5 4.5 0 0 1 8 12.5a4.49 4.49 0 0 1 1.606-3.446l-.367-.225L8 9.586zM16 9.671V4.697l-5.803 3.546.338.208A4.5 4.5 0 0 1 12.5 8c1.414 0 2.675.652 3.5 1.671"
+                    />
+                    <path
+                      d="M15.834 12.244c0 1.168-.577 2.025-1.587 2.025-.503 0-1.002-.228-1.12-.648h-.043c-.118.416-.543.643-1.015.643-.77 0-1.259-.542-1.259-1.434v-.529c0-.844.481-1.4 1.26-1.4.585 0 .87.333.953.63h.03v-.568h.905v2.19c0 .272.18.42.411.42.315 0 .639-.415.639-1.39v-.118c0-1.277-.95-2.326-2.484-2.326h-.04c-1.582 0-2.64 1.067-2.64 2.724v.157c0 1.867 1.237 2.654 2.57 2.654h.045c.507 0 .935-.07 1.18-.18v.731c-.219.1-.643.175-1.237.175h-.044C10.438 16 9 14.82 9 12.646v-.214C9 10.36 10.421 9 12.485 9h.035c2.12 0 3.314 1.43 3.314 3.034zm-4.04.21v.227c0 .586.227.8.581.8.31 0 .564-.17.564-.743v-.367c0-.516-.275-.708-.572-.708-.346 0-.573.245-.573.791"
+                    />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+
+            <div class="col-md-3 text-end">
+              <ul
+                class="nav col-12 col-md-auto mb-2 mb-md-0 justify-content-center accessibility-controls"
+              >
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="screen-reader-btn"
+                    role="button"
+                    tabindex="0"
+                  >
+                    Screen Reader
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-decrease"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A-
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-reset"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-increase"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A+
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="invert-btn"
+                    role="button"
+                    tabindex="0"
+                    title="Invert Colors"
+                  >
+                    ⬤
+                  </div>
+                </li>
+               
+              </ul>
+            </div>
+          </header>
+        </div>
+      </div>
+
+      <div id="sticky-nav">
+        <div class="sec2">
+          <nav class="navbar navHead2" id="navBar">
+            <div class="container-fluid">
+              <a class="navbar-brand navDrop" href="#" style="color: white">
+                <img
+                  src="../photo/New Nit Logo (1).png"
+                  alt="nit manipur"
+                  class="NITlogo"
+                  height="150px"
+                />
+              </a>
+              <div class="searchTab">
+                <nav class="navbar searchTab2">
+                  <div class="container-fluid">
+                    <form class="d-flex" role="search">
+                      <input
+                        class="form-control me-2"
+                        type="search"
+                        placeholder="Search"
+                        aria-label="Search"
+                      />
+                      <button class="btn btn-outline-success" type="submit">
+                        Search
+                      </button>
+                    </form>
+                  </div>
+                </nav>
+                <button
+                  class="navbar-toggler navBtn"
+                  type="button"
+                  data-bs-toggle="offcanvas"
+                  data-bs-target="#offcanvasNavbar"
+                  aria-controls="offcanvasNavbar"
+                  aria-label="Toggle navigation"
+                >
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div
+                  class="offcanvas offcanvas-end accnts"
+                  tabindex="-1"
+                  id="offcanvasNavbar"
+                  aria-labelledby="offcanvasNavbarLabel"
+                  style="background-color: #002a28"
+                >
+                  <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                      Accounts
+                    </h5>
+                    <button
+                      type="button"
+                      class="btn-close btn-close-white"
+                      data-bs-dismiss="offcanvas"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                      <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#"
+                          >Webmail</a
+                        >
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">e-office</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">MIS</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">Faculty/Staff login</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+
+         <div class="secL">
+      <nav class="navbar navbar-expand-lg navbar-dark lastNav " aria-label="Tenth navbar example">
+        <div class="container-fluid">
+          <button class="navbar-toggler collapsed navBtn2" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarsExample08" aria-controls="navbarsExample08" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="container-fluid collapse  navbar-collapse justify-content-md-center" id="navbarsExample08">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="./" role="button" aria-expanded="false">
+                  Home
+                </a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  People
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="faculty.html">Faculty</a></li>
+                  <li><a class="dropdown-item" href="staff.html">Staff</a></li>
+                  <li><a class="dropdown-item" href="lab-in.html">Laboratory-in-charge</a></li>
+                  <li><a class="dropdown-item" href="students.html">Students</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Academics
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="course.html">Course Structure</a></li>
+                  <li><a class="dropdown-item" href="syllabus.html">Syllabus</a></li>
+                  <li><a class="dropdown-item" href="timetable.html">Time-Table</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                 Department committee
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="dppc.html">DPPC</a></li>
+                  <li><a class="dropdown-item" href="dupc.html">DUPC</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                 Research
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="sponproject.html">Sponsored Project</a></li>
+                  <li><a class="dropdown-item" href="consultan.html">Consultancies</a></li>
+                  <li><a class="dropdown-item" href="publication.html">Publications</a></li>
+                </ul>
+              </li>
+
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+      </div>
+      
+      <!-- SPACER: This prevents content jumping -->
+      <div id="sticky-nav-spacer"></div>
+    </section>
+     <br>
+    
+     <section class="about-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-9 inner-content">
+                        
+<div id="ctl00_ContentPlaceHolder_Main_UpdatePanel_Home">
+	
+            <div class="matter1">
+                            <h2>PUBLICATION IN JOURNALS</h2>
+<h5>Year 2017-19</h5>
+<ol>
+<li><strong>Vikash Kumar Singh Chauhan and Dushyant Singh</strong> “Numerical study on air-atomized water mist cooling of a heated flat plate” Heat Transfer Research – (DOI: 10.1615/HeatTransRes.2019026068) <strong>(SCIE).</strong></li>
+<li><strong>Thockcham Subhaschandra Singh, Tikendra Nath Verma</strong>; Taguchi design approach for extraction of methyl ester from waste cooking oil using synthesized CaO as heterogeneous catalyst: Response surface methodology optimization; Energy Conversion and Management; Vol. 182, p.p. 383-397. (2019). <strong>(SCI)</strong></li>
+<li><strong>Upendra Rajak, Tikendra Nath Verma</strong>; A comparative analysis of engine characteristics from various biodiesels: Numerical study; Energy Conversion and Management; Vol. 180, p.p. 904-923. (2019). <strong>(SCI)</strong></li>
+<li><strong>Satishchandra Salam, Tikendra Nath Verma</strong>; Appending empirical modelling to numerical solution for behaviour characterization of microalgae biodiesel; Energy Conversion and Management; Vol. 180, p.p. 496-510. (2019). <strong>(SCI)</strong></li>
+<li><strong>Upendra Rajak</strong>, Prerana Nashine, <strong>Tikendra Nath Verma</strong>; Assessment of diesel engine performance using spirulina microalgae biodiesel; <em>Energy;</em> Vol. 166, p.p. 1025-1036 (2019). <strong>(SCI)</strong></li>
+<li>A. Sibo Anthony, Tikendra Nath Verma; Numerical analysis of natural convection in a room heated with a radiator and its implication on thermal comfort; Journal of Thermal Engineering; (2019) <strong>(Accepted</strong>). <strong>(ESCI, SCOPUS).</strong></li>
+<li><strong>B. Praveen Kumar and Anil Kumar Birru</strong>, “Strengthening of mechanical and Tribological properties of Al-4.5%Cu Matrix alloy with the addition of bamboo leaf ash”, Results in Physics, Vol. 10, 2018, pp. 360–373. Elsevier publication <strong>(SCIE)</strong></li>
+<li><strong>B. Praveen Kumar and Anil Kumar Birru</strong> “Characterization of Al-4.5%Cu alloy with the addition of silicon carbide and bamboo leaf ash”, Kovove, Vol. 56, 2018, pp. 1-13. Published by: <a href="http://www.umms.sav.sk/" target="_new">Institute of Materials and Machine Mechanics</a>, Slovak Academy of Sciences, Bratislava.<strong> </strong></li>
+<li><strong>B. Praveen Kumar and Anil Kumar Birru</strong>, “Microstructure and mechanical properties of aluminium metal matrix composites with addition of bamboo leaf ash by stir casting method”, Transactions of Nonferrous Metals Society of China, Vol. 27, No. 12, 2018, pp. 2555-2572. Elsevier publication <strong>(SCIE)</strong></li>
+<li><strong>ChinnaApparaoKummari and Anil Kumar Birru</strong>, “Grain refinement of Al-3.5FeNb-1.5C master alloy on pure Al and Al-9.8Si-3.4Cu alloy”, China Foundry Journal, Vol. 15, No.4, 2018, pp. 314–319. Springer Publication. <strong>(SCIE)</strong></li>
+<li><strong>Srinivasa Rao Pulivati and Anil Kumar Birru</strong>, “Optimization of green sand mould system using Taguchi based grey relational analysis”, China Foundry Journal, Vol. 15, No.2, 2018, pp. 152–159. Springer Publication. <strong>(SCIE)</strong> </li>
+<li><strong>Srinivasa Rao Pulivati and Anil Kumar Birru</strong>, “Effect of Mould Coatings and Pouring Temperature on the Fluidity of Different Thin Cross-Sections of A206 Alloy by Sand Casting”, Trans Indian Inst Metals (IIM), Vol.71, No.7, 2018, pp. 1735-1745. Springer Publication. <strong>(SCIE)</strong></li>
+<li><strong>B. Praveen Kumar and Anil Kumar Birru</strong>, “Tribological Behavior of Aluminium Metal Matrix Composite with Addition of Bamboo Leaf Ash by GRA-Taguchi Method”, Vol. 40, No. 2 (2018), pp 311-325. Published by: Faculty of Engineering, University of Kragujevac, Serbia <strong>(Scopus).</strong></li>
+<li><strong>B. Praveen Kumar and Anil Kumar Birru</strong>, “Strengthening of Al-4.5%Cu alloy with the addition of Silicon Carbide and Bamboo Leaf Ash” International Journal of Structural Integrity, Emerald insight Publishers, Accepted on  09-May- 2018 <strong>(Scopus).</strong></li>
+<li><strong>H. Neeranjan Singh</strong> and A. Layek, “Experimental Study of the Effect of Compression Ratio on the Characteristics of a Biogas Fueled Dual Fuel Compression Ignition Engine” International Journal of Renewable Energy Research, vol. 8, no. 4, 2018 <strong>(SCOPUS).</strong></li>
+<li><strong>Tikendra Nath Verma</strong>, Shobha Lata Sinha; Experimental and numerical investigation of contaminant control in Intensive Care Unit: A case study of Raipur, India; Journal of Thermal Engineering; (2018). <strong>(Accepted). </strong><strong>(ESCI, SCOPUS).</strong></li>
+<li><strong>Upendra Rajak</strong>, Prerana Nashine, <strong>Tikendra Nath Verma</strong>; Comparative assessment of the emission characteristics of first, second and third generation biodiesel as fuel in a diesel engine; Journal of Thermal Engineering. (2018). <strong>(Accepted). </strong><strong>(ESCI, SCOPUS).</strong></li>
+<li><strong>Upendra Rajak, Tikendra Nath Verma</strong>; Spirulina microalgae biodiesel – A novel renewable alternative energy source for compression ignition engine; Journal of Cleaner Production; Vol. 201, p.p. 343-357 (2018). <strong>(SCI)</strong></li>
+<li>Prerana Nashine, <strong>Subhaschandra Singh</strong>, <strong>Upendra Rajak</strong>,  <strong>Tikendra Nath Verma</strong>; Effect of Dean number on the heat transfer characteristics of a helical coil tube with variable velocity & pressure inlet; Journal of Thermal Engineering. <strong>(Accepted). </strong><strong>(ESCI, SCOPUS).</strong></li>
+<li><strong>Rajak U,</strong> P. Nashine, <strong>Thokchom Subhaschandra Singh and T.N. Verma</strong> (2018) Numerical investigation of combustion, performance and emission characteristics of various biofuels. Energy Conversion and Management, Elsevier Publications, Vol. 156, p.p- 235-252, ISSN: 0196-8904. <strong>(SCI)</strong></li>
+<li>Sameer M.D and Anil Kumar Birru “Mechanical and metallurgical properties of friction stir welded dissimilar joints of AZ91 magnesium alloy and AA 6082-T6 aluminium alloy”, Journal of Magnesium and Alloys, JMA-D-18-00049R1 (Accepted on 29<sup>th</sup> September 2018). Published by Elsevier publication. <strong>(SCOPUS)</strong></li>
+<li><strong>Khundrakpam, N. S</strong>., Brar, G.S., & Deepak, D. (2018). Grey-Taguchi Optimization Of Near Dry EDM Process Parameters On The Surface Roughness. Materials Today: Proceedings, 5, 4445–4451. (<strong>SCOPUS)</strong></li>
+<li><strong>Thokchom Subhaschandra Singh, T.N. Verma</strong> and P. Nashine (2018) Analysis of an anaerobic digester using numerical and experimental method for biogas production. Materials Today: Proceedings, Elsevier Publications, Vol. 5 (2-Part-1), p.p- 5202-5207, ISSN: 2214-7853. <strong>(SCOPUS)</strong></li>
+<li><strong>H. Neeranjan Singh, T. S. Singh, and T. N. Verma</strong>, “Experimental study of biogas production using starch-rich food waste at pilot scale,” IOP Conf. Ser. Mater. Sci. Eng., no. 376, 2018. <strong>(SCOPUS)</strong></li>
+<li>Khundrakpam, N. S., Brar, G. S., & Deepak, D. (2018). Genetic algorithm approach for optimizing surface roughness of Near dry EDM. IOP Conference Series: Materials Science and Engineering, 376(1), 012130. <strong>(SCOPUS)</strong></li>
+<li><strong>Khundrakpam, N. S</strong>., Brar, G. S., & Deepak, D. (2018). Study on machining performances of Near-dry EDM. Journal of Emerging Technologies and Innovative Research, 5(5), 453–460.  <strong>(UGC)</strong></li>
+<li><strong>Khundrakpam, N. S.</strong>, Brar, G. S., Deepak, D., Engineering, M., Nanak, G., & Engineering, D. (2018). A Comparative Study on Machining Performance of wet EDM, Near Dry EDM and Powder Mixed Near Dry EDM. International Journal of Applied Engineering Research, 13(11), 9378–9381.<strong> (UGC)</strong></li>
+<li><strong>Thokchom Subhaschandra Singh</strong>, <strong>T.N. Verma</strong>, J. Md, P.K. Singh, K. Md, Kh. Ajitkumar, N.W. Singh and H.D. Singh (2018) Forced convective solar air heater: Effective of thermal storage materials.<em> </em><em>International Journal of Applied Engineering </em><em>Research</em>, RIP Publications, Vol. 13 (8), p.p- 5877-5880, ISSN: 0973-9769. <strong>(OTHERS/ UGC)</strong></li>
+<li>K. Natarajan, <strong>Thokchom Subhaschandra Singh</strong>, P. Nashine and T.N. Verma (2018) Performance of solar dryer for Solanum lycopersicum drying. International Journal of Applied Engineering Research, RIP Publications, Vol. 13 (9), p.p- 6641-6647, ISSN: 0973-9769. <strong>(OTHERS/ UGC)</strong></li>
+<li>Brar, G. S., <strong>Khundrakpam, N. S</strong>., & Deepak, D. (2018). Formulating Empirical Model of MRR of Near-Dry EDM, 7th International & 28th All India Manufacturing Technology, Design and Research Conference (AIMTDR 2018), 13-15 Dec. 2018. Under process for Spinger Book Chapter.</li>
+</ol>
+<h5>Year 2017-15</h5>
+<ol>
+<li>Rosang Pongen , <strong>Anil Kumar Birru</strong>  and P. Parthiban, “Optimization of Die Casting Process parameters of A713 alloy by using Genetic Algorithm Approach ”, Universidad Del Zulia, pp. 165-177. Published by Univ Zulia, Facultad Agronomia, Venezuela. <strong>(SCIE)</strong></li>
+<li>C. HariKrishna, Davidson, M. J., and <strong>Anil Kumar B</strong>. "Effect of Aging on Hardness in the Ring Compression Tests Using Experimental and Finite Element Investigations," Journal of Testing and Evaluation, Vol. 45, No. 6, (2017), pp. 1-10. American Society for Testing Materials, <strong>(SCIE)</strong></li>
+<li><strong>K. Ch. Apparao and Anil kumar Birru</strong>, “QFD-Taguchi based hybrid approach in die casting process optimization”, Transactions of Nonferrous Metals Society of China Vol.27, 2017, pp. 2345−2356. Elsevier publication <strong>(SCIE)</strong></li>
+<li><strong>Dushyant Singh</strong>, B. Premachandran, Sangeeta Kohli “Double circular air jet impingement cooling of a heated circular cylinder” International Journal of Heat and Mass Transfer, 109, 619-646, 2017,  (<strong>SCI</strong>).<strong> </strong></li>
+<li><strong>T.N. Verma</strong>, P. Nashine, <strong>D.V. Singh, Thokchom Subhaschandra Singh</strong> and D. Panwar (2017) ANN: Prediction of an experimental heat transfer analysis of concentric tube heat exchanger with corrugated inner tubes. Applied Thermal Engineering, Elsevier Publications, Vol. 120, p.p-219-227, ISSN: 1359-4311. <strong>(SCI)</strong></li>
+</ol>
+                        </div>
+             
+        
+</div>
+
+</div> </section>
+<br><br>
+<footer>
+    <h3>Department of Mechanical Engineering, National Institute of Technology, Manipur</h3>
+  <h6>Copyright 2026 &copy; <a href="#">NIT MANIPUR</a></h6>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+crossorigin="anonymous"></script>
+<script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <section class="head">
+      <div id="top-section">
+        <div class="container-fluid navHead">
+          <header
+            class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-between py-3"
+          >
+            <div class="col-md-3 mb-2 mb-md-0">
+              <ul
+                class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0"
+              >
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Facebook">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-facebook"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Instagram">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-instagram"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="LinkedIn">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-linkedin"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navHover" href="#" aria-label="Twitter">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-twitter-x"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#" aria-label="YouTube">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="26"
+                      height="26"
+                      fill="white"
+                      class="bi bi-youtube"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a
+                    class="nav-link dropdown-toggle navDrop"
+                    href="#"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    English
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">English</a></li>
+                    <li><a class="dropdown-item" href="#">Hindi</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <ul
+              class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0 contactInfo"
+            >
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="tel:1234523"
+                  aria-label="Call us: 1234523"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="white"
+                    class="bi bi-telephone-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" aria-label="fax us:NIT Manipur">
+                  <img src="../photo/fax.png" alt="" height="26px" />
+                </a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="mailto:admin@nitmanipur.ac.in"
+                  aria-label="Email: admin@nitmanipur.ac.in"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    fill="White"
+                    class="bi bi-envelope-at-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2 2A2 2 0 0 0 .05 3.555L8 8.414l7.95-4.859A2 2 0 0 0 14 2zm-2 9.8V4.698l5.803 3.546zm6.761-2.97-6.57 4.026A2 2 0 0 0 2 14h6.256A4.5 4.5 0 0 1 8 12.5a4.49 4.49 0 0 1 1.606-3.446l-.367-.225L8 9.586zM16 9.671V4.697l-5.803 3.546.338.208A4.5 4.5 0 0 1 12.5 8c1.414 0 2.675.652 3.5 1.671"
+                    />
+                    <path
+                      d="M15.834 12.244c0 1.168-.577 2.025-1.587 2.025-.503 0-1.002-.228-1.12-.648h-.043c-.118.416-.543.643-1.015.643-.77 0-1.259-.542-1.259-1.434v-.529c0-.844.481-1.4 1.26-1.4.585 0 .87.333.953.63h.03v-.568h.905v2.19c0 .272.18.42.411.42.315 0 .639-.415.639-1.39v-.118c0-1.277-.95-2.326-2.484-2.326h-.04c-1.582 0-2.64 1.067-2.64 2.724v.157c0 1.867 1.237 2.654 2.57 2.654h.045c.507 0 .935-.07 1.18-.18v.731c-.219.1-.643.175-1.237.175h-.044C10.438 16 9 14.82 9 12.646v-.214C9 10.36 10.421 9 12.485 9h.035c2.12 0 3.314 1.43 3.314 3.034zm-4.04.21v.227c0 .586.227.8.581.8.31 0 .564-.17.564-.743v-.367c0-.516-.275-.708-.572-.708-.346 0-.573.245-.573.791"
+                    />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+
+            <div class="col-md-3 text-end">
+              <ul
+                class="nav col-12 col-md-auto mb-2 mb-md-0 justify-content-center accessibility-controls"
+              >
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="screen-reader-btn"
+                    role="button"
+                    tabindex="0"
+                  >
+                    Screen Reader
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-decrease"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A-
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-reset"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="font-increase"
+                    role="button"
+                    tabindex="0"
+                  >
+                    A+
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div
+                    class="nav-link navDrop accessibility-btn"
+                    id="invert-btn"
+                    role="button"
+                    tabindex="0"
+                    title="Invert Colors"
+                  >
+                    ⬤
+                  </div>
+                </li>
+               
+              </ul>
+            </div>
+          </header>
+        </div>
+      </div>
+
+      <div id="sticky-nav">
+        <div class="sec2">
+          <nav class="navbar navHead2" id="navBar">
+            <div class="container-fluid">
+              <a class="navbar-brand navDrop" href="#" style="color: white">
+                <img
+                  src="../photo/New Nit Logo (1).png"
+                  alt="nit manipur"
+                  class="NITlogo"
+                  height="150px"
+                />
+              </a>
+              <div class="searchTab">
+                <nav class="navbar searchTab2">
+                  <div class="container-fluid">
+                    <form class="d-flex" role="search">
+                      <input
+                        class="form-control me-2"
+                        type="search"
+                        placeholder="Search"
+                        aria-label="Search"
+                      />
+                      <button class="btn btn-outline-success" type="submit">
+                        Search
+                      </button>
+                    </form>
+                  </div>
+                </nav>
+                <button
+                  class="navbar-toggler navBtn"
+                  type="button"
+                  data-bs-toggle="offcanvas"
+                  data-bs-target="#offcanvasNavbar"
+                  aria-controls="offcanvasNavbar"
+                  aria-label="Toggle navigation"
+                >
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div
+                  class="offcanvas offcanvas-end accnts"
+                  tabindex="-1"
+                  id="offcanvasNavbar"
+                  aria-labelledby="offcanvasNavbarLabel"
+                  style="background-color: #002a28"
+                >
+                  <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                      Accounts
+                    </h5>
+                    <button
+                      type="button"
+                      class="btn-close btn-close-white"
+                      data-bs-dismiss="offcanvas"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                      <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#"
+                          >Webmail</a
+                        >
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">e-office</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">MIS</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">Faculty/Staff login</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+
+         <div class="secL">
+      <nav class="navbar navbar-expand-lg navbar-dark lastNav " aria-label="Tenth navbar example">
+        <div class="container-fluid">
+          <button class="navbar-toggler collapsed navBtn2" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarsExample08" aria-controls="navbarsExample08" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="container-fluid collapse  navbar-collapse justify-content-md-center" id="navbarsExample08">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="../" role="button" aria-expanded="false">
+                  Home
+                </a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  People
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../faculty.html">Faculty</a></li>
+                  <li><a class="dropdown-item" href="../staff.html">Staff</a></li>
+                  <li><a class="dropdown-item" href="../lab-in.html">Laboratory-in-charge</a></li>
+                  <li><a class="dropdown-item" href="../students.html">Students</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Academics
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href=".../course.html">Course Structure</a></li>
+                  <li><a class="dropdown-item" href="../syllabus.html">Syllabus</a></li>
+                  <li><a class="dropdown-item" href="../timetable.html">Time-Table</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                 Department committee
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../dppc.html">DPPC</a></li>
+                  <li><a class="dropdown-item" href="../dupc.html">DUPC</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                 Research
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../sponproject.html">Sponsored Project</a></li>
+                  <li><a class="dropdown-item" href="../consultan.html">Consultancies</a></li>
+                  <li><a class="dropdown-item" href="../publication.html">Publications</a></li>
+                </ul>
+              </li>
+
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+      </div>
+      
+      <!-- SPACER: This prevents content jumping -->
+      <div id="sticky-nav-spacer"></div>
+    </section> 
+    <br><br>
+
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="photo col-sm-10 col-lg-4"> 
+                    <img src="" alt="shuma">
+                </div>
+                
+                <div class="text col-sm-10 col-lg-6">
+                    <p>
+                 Dr. Shuma Adhikarii<br>
+                   Assistant Professor , ELECTRICAL ENGINEERING <br>
+                    Email: shumaadhikari@nitmanipur.ac.in
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </section>  <br><br>
+
+     <section class="mainBD5 container-fluid">
+    
+    <hr style="color: white;">
+
+    <div>
+          
+           <div class="nav nav-tabs admission" id="nav-tab" role="tablist">
+              <button class="nav-link active " id="nav-home-tab" data-bs-toggle="tab" data-bs-target="#nav-home" type="button" role="tab" aria-controls="nav-home" aria-selected="true">Home</button>
+              <button class="nav-link" id="nav-profile-tab" data-bs-toggle="tab" data-bs-target="#nav-profile" type="button" role="tab" aria-controls="nav-profile" aria-selected="false">Publications</button>
+              <button class="nav-link" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#nav-contact" type="button" role="tab" aria-controls="nav-contact" aria-selected="false">Academics</button>
+              <button class="nav-link" id="nav-disabled-tab" data-bs-toggle="tab" data-bs-target="#nav-disabled" type="button" role="tab" aria-controls="nav-disabled" aria-selected="false">Projects</button>
+              <button class="nav-link" id="nav-other-tab" data-bs-toggle="tab" data-bs-target="#nav-other" type="button" role="tab" aria-controls="nav-other" aria-selected="false">Other Activities</button>
+            </div>
+    
+          <div class="tab-content admContent" id="nav-tabContent">
+            <div class="tab-pane fade show active" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab" tabindex="0"><p>
+
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos animi, odio repellendus pariatur deserunt asperiores ipsa architecto reprehenderit obcaecati adipisci, itaque ad iusto nulla deleniti molestias! Explicabo quam illo facere.
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit obcaecati saepe tenetur, consequuntur autem quidem sunt ipsum deserunt ut dolorum in ducimus non exercitationem assumenda! Sequi non porro minima at.
+              A quisquam vero earum, dolor, fuga totam sed nesciunt dolorem laborum, placeat eaque nobis beatae. Ex alias incidunt iusto. Incidunt facilis quibusdam ipsum dicta minima quis beatae repellendus illum nulla?
+              Eius debitis odio pariatur perferendis ipsam unde iusto laborum? Deserunt, nulla quasi animi quam suscipit ipsa maxime quidem quas quos nostrum iusto blanditiis officiis voluptate in minus iure fugiat officia.
+              Placeat sed voluptate suscipit error, distinctio quibusdam earum quaerat iste veniam rem quia obcaecati possimus atque dignissimos magni officiis repudiandae doloribus, cum voluptatem nemo dolor repellat nulla debitis. Ullam, debitis.
+              Explicabo excepturi, temporibus aut repudiandae iste veniam quisquam numquam sunt tempore ipsa quibusdam incidunt voluptatibus qui dicta debitis dolorum accusantium, quasi ducimus! Dolore deleniti soluta quia facilis a quas officiis.
+              Adipisci exercitationem hic necessitatibus veritatis aperiam, soluta quisquam harum ducimus saepe animi nam nemo quas consequuntur id? Nam numquam pariatur eos magni, enim perferendis nesciunt adipisci? Molestiae possimus cumque earum!
+              Vel sapiente doloremque beatae qui et architecto, asperiores magnam consectetur molestiae omnis nemo a. Nemo aspernatur accusantium, quam architecto fuga corrupti vel rem sed in atque modi aliquid voluptas et.
+              Iure obcaecati qui, voluptas ad eius debitis molestias fuga, itaque aspernatur rem praesentium quibusdam natus? Eaque voluptates amet quibusdam eligendi, quod debitis reiciendis sit cum magni architecto libero explicabo ut?
+              Autem assumenda labore cumque eos mollitia fugit eligendi sit odit neque. Possimus consectetur dolor quis fugiat necessitatibus soluta adipisci exercitationem quo eligendi cumque voluptates harum facilis, perspiciatis hic impedit odit!
+              Magnam, ex velit laborum aliquam illo eius ratione architecto inventore voluptates impedit dolor autem hic beatae itaque asperiores aspernatur minus temporibus aperiam, dolorem rerum. Impedit, sint? Consequuntur dolor impedit fugiat.  Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae excepturi corporis esse at architecto maiores ab enim totam placeat hic! Cumque vel blanditiis quibusdam odit quae sapiente modi, veritatis excepturi!
+              Saepe sit ab deserunt. Eaque autem commodi similique, voluptatibus eos veniam dignissimos nobis a deserunt? Quidem quod mollitia suscipit ullam nemo optio, reiciendis vitae harum similique adipisci natus maxime officiis.
+              Inventore cumque provident tempore aliquid eveniet? Commodi repellendus harum officiis itaque magnam mollitia pariatur officia odio similique voluptatibus quam cum debitis vel, natus quae rerum voluptas cupiditate beatae odit nobis.
+              Pariatur atque facilis soluta, nulla illo vero fugit nobis recusandae. Blanditiis accusamus cum obcaecati assumenda quam! Voluptatibus minima, eveniet hic voluptate ex voluptatem quae, unde, cum dolor dignissimos minus est?
+              Quaerat possimus illum non atque itaque velit iure molestias dicta id harum ab ipsam adipisci, accusamus facilis earum ex debitis iusto, nam autem delectus eum? Amet laudantium dolores necessitatibus mollitia.
+              </p>
+            </div>
+            <div class="tab-pane fade" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab" tabindex="0">
+              <p>
+
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo numquam obcaecati pariatur similique, asperiores libero tempora ipsa quisquam magni veritatis modi exercitationem delectus voluptates! Nulla incidunt eveniet officia maiores veniam?
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Explicabo, nihil? Animi, dolorum. Dolorum nesciunt accusantium distinctio adipisci, repellat obcaecati reiciendis fugit illo dicta, sapiente, voluptate amet. Voluptatem ratione beatae voluptas.
+              Nemo molestias saepe perferendis beatae quod consectetur voluptatum explicabo quidem dignissimos excepturi alias, tenetur sint architecto quae eaque maxime earum quam veritatis labore quos totam magni molestiae iure. Consectetur, odio.
+              Eos asperiores, laudantium corporis impedit, earum aut perspiciatis eligendi, recusandae culpa voluptate explicabo! Earum magnam facilis iusto, officiis neque culpa delectus, impedit sint, ea modi velit a perspiciatis quas natus?
+              Vero exercitationem ratione facilis sit doloremque possimus accusantium. Quo fugit necessitatibus animi omnis nemo illum, eaque quasi distinctio pariatur eos obcaecati consectetur nisi, atque consequatur. Aspernatur minima possimus rerum unde.
+              Et facilis quibusdam culpa inventore? Doloremque qui omnis delectus hic ullam repellat vero distinctio debitis quod atque pariatur dolorum, veniam eligendi adipisci non commodi facere ad quae quia ea? Distinctio!
+              </p>
+            </div>
+            <div class="tab-pane fade" id="nav-contact" role="tabpanel" aria-labelledby="nav-contact-tab" tabindex="0">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit inventore ab architecto, mollitia eligendi nulla voluptatem tenetur optio quam, accusamus explicabo id odio dolorem minus expedita impedit! Laboriosam, culpa totam.
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure dolore soluta deserunt laborum amet illo voluptas, fugiat assumenda corrupti dignissimos expedita, fuga a non esse. Mollitia, rem earum? Architecto, nemo.
+              Quam unde explicabo temporibus, delectus animi enim pariatur commodi minus iste quibusdam itaque at eum sapiente quae magnam alias nam quod praesentium deleniti beatae. Dolore a omnis unde reprehenderit quo?
+              Modi ullam nostrum sapiente quod temporibus debitis! Qui ut eaque totam animi quam quaerat vero quo voluptate, quod nam at distinctio expedita provident veritatis perspiciatis asperiores, voluptas ea magni officiis!
+              Pariatur quae excepturi hic rem tempora. Rerum accusamus veritatis fuga natus explicabo architecto voluptate repellendus repellat! Maiores eum iure ad provident nobis, rem laborum repellat. Officiis quos expedita laboriosam soluta?
+              Tempore quas, itaque maiores, commodi cumque odit eos perferendis dolorem ipsum repudiandae expedita voluptatum maxime velit tempora exercitationem impedit voluptas aliquid repellendus labore illo nulla quo suscipit architecto alias! Commodi.
+              In earum corrupti odit nesciunt! At iusto dignissimos consequuntur animi et totam eius, perferendis vel iure sunt unde dolorem provident, aperiam molestiae ipsum maiores vitae voluptatum eum beatae asperiores eos.
+              Animi, officia eligendi! Omnis laudantium distinctio suscipit officiis aperiam fuga vitae facilis sequi! Saepe tenetur nisi, cupiditate nulla sunt magni sint numquam? Voluptas id porro ullam voluptatibus blanditiis quas quasi!
+              Atque magnam nobis non perspiciatis, ab maxime nesciunt hic ea aliquam quidem consequuntur quos asperiores quas quisquam possimus dolorum, ad laborum quibusdam. Tempora quasi, vero quae nobis culpa quo distinctio.
+              Quisquam facere nobis nam, commodi maiores quibusdam soluta earum impedit quaerat placeat sed nesciunt quia labore, nostrum dolorum mollitia cum excepturi voluptas suscipit laborum quas? Accusantium non tenetur iure obcaecati?
+              Deleniti ullam quo facilis aliquam quae eligendi natus libero quidem fugiat ut, quisquam nam veniam corporis. Laboriosam, nulla iure provident eaque similique accusamus, maxime pariatur, nostrum doloribus atque tempore repudiandae!</p>
+            </div>
+            <div class="tab-pane fade" id="nav-disabled" role="tabpanel" aria-labelledby="nav-disabled-tab" tabindex="0">
+              <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repudiandae nam et libero dolorem blanditiis cupiditate perferendis quos totam animi fuga atque, voluptatum unde quibusdam nihil sint similique distinctio beatae ducimus!
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reiciendis itaque, officiis minus voluptate vitae voluptas molestias asperiores facere, laboriosam, impedit consequuntur cum provident at qui voluptatum amet velit eaque delectus.
+              Ex asperiores saepe esse consectetur quis enim distinctio, voluptatibus id ducimus, ipsam, labore laborum? Necessitatibus sequi odit et ullam exercitationem porro, impedit reprehenderit iure sunt! Iste consequuntur aspernatur sequi tempore.
+              Dolores autem, magni neque quis perspiciatis nobis cumque mollitia possimus enim consectetur optio obcaecati amet? In, reiciendis maxime eveniet blanditiis illo natus deleniti, suscipit aut officia ratione animi aliquid itaque!
+              Porro ipsam quisquam itaque voluptates provident quibusdam quaerat tempore voluptatum assumenda, nisi tempora similique iste quos inventore culpa omnis sunt sequi ab iure. Nesciunt ea minus voluptates dignissimos ab maiores?
+              Id corrupti est quod, nam numquam distinctio, aspernatur ipsam maxime officia tempora eius velit vero. Labore nesciunt, sequi sit aperiam dicta quasi vitae quam pariatur iste. Ratione corrupti nam velit.
+              </p>
+            </div>
+            <div class="tab-pane fade" id="nav-other" role="tabpanel" aria-labelledby="nav-other-tab" tabindex="0">
+              <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repudiandae nam et libero dolorem blanditiis cupiditate perferendis quos totam animi fuga atque, voluptatum unde quibusdam nihil sint similique distinctio beatae ducimus!
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reiciendis itaque, officiis minus voluptate vitae voluptas molestias asperiores facere, laboriosam, impedit consequuntur cum provident at qui voluptatum amet velit eaque delectus.
+              Ex asperiores saepe esse consectetur quis enim distinctio, voluptatibus id ducimus, ipsam, labore laborum? Necessitatibus sequi odit et ullam exercitationem porro, impedit reprehenderit iure sunt! Iste consequuntur aspernatur sequi tempore.
+              Dolores autem, magni neque quis perspiciatis nobis cumque mollitia possimus enim consectetur optio obcaecati amet? In, reiciendis maxime eveniet blanditiis illo natus deleniti, suscipit aut officia ratione animi aliquid itaque!
+              Porro ipsam quisquam itaque voluptates provident quibusdam quaerat tempore voluptatum assumenda, nisi tempora similique iste quos inventore culpa omnis sunt sequi ab iure. Nesciunt ea minus voluptates dignissimos ab maiores?
+              Id corrupti est quod, nam numquam distinctio, aspernatur ipsam maxime officia tempora eius velit vero. Labore nesciunt, sequi sit aperiam dicta quasi vitae quam pariatur iste. Ratione corrupti nam velit.
+              </p>
+            </div>
+          </div>
+    </div>
+
+  </section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="index.js"></script>
+
+    <br><br>
+    <footer>
+       <span><h3>Department of Electrical Engineering, National Institute of Technology, Manipur</h3></span> 
+  <h6>Copyright 2026 &copy; <a href="#">NIT MANIPUR</a></h6>
+    </footer>
+  </body>
+</html>
