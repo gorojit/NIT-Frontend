@@ -311,13 +311,24 @@ h3{
     
 }
 table{
-    margin-left: 10px;
+    margin-left: 50px;
     
 }
 
+
 th, tr,td{
     border: 1px solid black;
-    
+    padding: 10px;
+}
+@media(max-width: 512px){
+  th, tr,td{
+    border: 1px solid black;
+    padding: 5px;
+    font-size: small;
+}
+table{
+  margin-left: 10px;
+}
 }
 footer{
             text-align: center;

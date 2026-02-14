@@ -194,8 +194,6 @@ if (slider && originalWrappers.length > 0) {
 }
 
 
-
-
 // Sticky Navigation with No Jump Fix
       window.addEventListener("scroll", function () {
         const navbar = document.getElementById("navBar");

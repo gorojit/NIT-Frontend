@@ -851,6 +851,19 @@ video {
   }
 }
 
+.deptbg{
+  
+    background-image: url('./photo/mainnit.jpeg'); /* Replace with your image path */
+  background-size: cover;   /* Ensures the image covers the entire area */
+  background-position: center; /* Keeps the image centered */
+  background-repeat: no-repeat; /* Prevents tiling */
+
+}
+.me-auto{
+
+  background-color: rgba(255, 255, 255, 0.49);
+}
+
 .mainBD5 h3 {
   background-color: #00463C;
   border-top-left-radius: 20px;
